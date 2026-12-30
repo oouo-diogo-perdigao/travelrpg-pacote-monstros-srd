@@ -1,0 +1,252 @@
+{
+  "nome": "Balor",
+  "nomeOriginal": "Balor",
+  "slug": "balor",
+  "nd": "19",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 17,
+    "especie": "Ínfero (Enorme)",
+    "antecedente": "ND 19 · 22.000 XP",
+    "alinhamento": "Caótico mau",
+    "xp": 22000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 26,
+      "destreza": 15,
+      "constituicao": 22,
+      "inteligencia": 20,
+      "sabedoria": 16,
+      "carisma": 22
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 262,
+      "maxima": 262,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d12",
+        "atual": 21
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a frio, elétrico; concussão, perfurante, e cortante de não mágicos ataques. Imunidade a fogo, veneno. Imunidade a condições — envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 19,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada longa",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 14,
+        "dano": "3d8+8",
+        "danoOutros": "3d8",
+        "tipo": "cortante + elétrico",
+        "alcance": "3 m",
+        "propriedades": "3 m · 3d8+8 cortante · 3d8 elétrico",
+        "ameaca": ""
+      },
+      {
+        "nome": "Chicote",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 14,
+        "dano": "2d6+8",
+        "danoOutros": "3d6",
+        "tipo": "cortante + fogo",
+        "alcance": "9 m",
+        "propriedades": "Força CD 20 · 9 m · 7,5 m · 2d6+8 cortante · 3d6 fogo",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Agonia mortal",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "20d6",
+        "descricao": "Destreza CD 20 · 9 m · 20d6 fogo · metade no sucesso"
+      },
+      {
+        "nome": "Aura de fogo",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "3d6",
+        "descricao": "1,5 m · 3d6 fogo"
+      },
+      {
+        "nome": "Resistência à magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem em salvaguardas contra magias e efeitos mágicos."
+      },
+      {
+        "nome": "Armas mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com armas contam como mágicos."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 1 × Espada longa / 1 × Chicote"
+      },
+      {
+        "nome": "Teleporte",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vai com o equipamento a um espaço livre que possa ver. 36 m"
+      },
+      {
+        "nome": "Variante de invocar demônio (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "18 m · 1 min"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Balor · Ínfero (Enorme)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão verdadeira 36 m, Percepção passiva 13. Idiomas — Abissal, telepatia 36 m. Voo 24 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

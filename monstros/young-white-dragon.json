@@ -1,0 +1,219 @@
+{
+  "nome": "Dragão Branco Jovem",
+  "nomeOriginal": "Young White Dragon",
+  "slug": "young-white-dragon",
+  "nd": "6",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Dragão (Grande)",
+    "antecedente": "ND 6 · 2.300 XP",
+    "alinhamento": "Caótico mau",
+    "xp": 2300,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 18,
+      "destreza": 10,
+      "constituicao": 18,
+      "inteligencia": 6,
+      "sabedoria": 11,
+      "carisma": 12
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "esp",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 133,
+      "maxima": 133,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 14
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a frio",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "2d10+4",
+        "danoOutros": "1d8",
+        "tipo": "perfurante + frio",
+        "alcance": "3 m",
+        "propriedades": "3 m · 2d10+4 perfurante · 1d8 frio",
+        "ameaca": ""
+      },
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "2d6+4",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Caminhar no gelo",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Ignora terreno difícil de gelo e neve e escala gelo sem teste."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Uma mordida e duas garras."
+      },
+      {
+        "nome": "Sopro gélido (recarga 5-6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "10d8",
+        "descricao": "Constituição CD 15 · cone de 9 m · 10d8 frio · metade no sucesso"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Dragão Branco Jovem · Dragão (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 9 m, visão no escuro 36 m, Percepção passiva 16. Idiomas — Comum, Dracônico. Voo 24 m. Natação 12 m. Escavação 6 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

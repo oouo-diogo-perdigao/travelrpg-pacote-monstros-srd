@@ -1,0 +1,241 @@
+{
+  "nome": "Marilith",
+  "nomeOriginal": "Marilith",
+  "slug": "marilith",
+  "nd": "16",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Corruptor (demônio) (Grande)",
+    "antecedente": "ND 16 · 15.000 XP",
+    "alinhamento": "Caótico e mau",
+    "xp": 15000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 18,
+      "destreza": 20,
+      "constituicao": 20,
+      "inteligencia": 18,
+      "sabedoria": 16,
+      "carisma": 20
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 189,
+      "maxima": 189,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 18
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: elétrico, fogo, frio; contundente, perfurante e cortante de ataques não mágicos; Imunidade a dano: veneno; Imunidade a condições: envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Longa",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d8",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "Ataque mágico"
+      },
+      {
+        "nome": "Cauda",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d10",
+        "danoOutros": "",
+        "tipo": "contundente",
+        "alcance": "3 m",
+        "propriedades": "Médio ou menor é agarrado e impedido (escapar CD 19); acerta automaticamente o alvo agarrado"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Armas Mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com armas da marilith são mágicos."
+      },
+      {
+        "nome": "Reativa",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode realizar uma reação em cada turno do combate."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza sete ataques: seis com espadas longas e um com a cauda."
+      },
+      {
+        "nome": "Teleporte",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Teleporta-se magicamente com seu equipamento para espaço desocupado visível a até 36 m."
+      },
+      {
+        "nome": "Aparar",
+        "origem": "Reação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Soma +5 à CA contra um ataque corpo a corpo que a acertaria, se vir o atacante e empunhar arma corpo a corpo."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Demônio com torso feminino de seis braços armados com espadas e longo corpo inferior de serpente.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos: visão verdadeira 36 m, Percepção passiva 13. Idiomas: Abissal, telepatia 36 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

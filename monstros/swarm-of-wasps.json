@@ -1,0 +1,186 @@
+{
+  "nome": "Enxame de Vespas",
+  "nomeOriginal": "Swarm of Wasps",
+  "slug": "swarm-of-wasps",
+  "nd": "1/2",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Besta (Médio — enxame de bestas Miúdas)",
+    "antecedente": "ND 1/2 · 100 XP",
+    "alinhamento": "Imparcial",
+    "xp": 100,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 3,
+      "destreza": 13,
+      "constituicao": 10,
+      "inteligencia": 1,
+      "sabedoria": 7,
+      "carisma": 1
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 22,
+      "maxima": 22,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 5
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: concussão, cortante, perfurante; Imunidade a condições: agarrado, amedrontado, atordoado, caído, enfeitiçado, impedido, paralisado, petrificado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 12,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 1.5,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Ferroadas",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 3,
+        "dano": "4d4",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "0 m",
+        "propriedades": "Causa 2d4 se estiver com metade dos PV ou menos",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Enxame",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode ocupar o espaço de outra criatura e vice-versa, passar por aberturas onde caiba um inseto Miúdo e não pode recuperar PV nem receber PV temporários."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Nuvem furiosa de vespas amarelas e negras zumbindo em sincronia e atacando com ferrões contínuos.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 12 (armadura natural). Deslocamento: voo 9 m. Sentidos: percepção às cegas 3 m, Percepção passiva 8. Idiomas: —. ND 1/2. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

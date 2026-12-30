@@ -1,0 +1,230 @@
+{
+  "nome": "Assassino",
+  "nomeOriginal": "Assassin",
+  "slug": "assassin",
+  "nd": "8",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Humanoide (Médio)",
+    "antecedente": "ND 8 · 3.900 XP",
+    "alinhamento": "Qualquer não boa tendência",
+    "xp": 3900,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 11,
+      "destreza": 16,
+      "constituicao": 14,
+      "inteligencia": 13,
+      "sabedoria": 11,
+      "carisma": 10
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": false,
+      "inteligencia": true,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "acrobacia": "prof",
+      "enganacao": "prof",
+      "percepcao": "prof",
+      "furtividade": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 78,
+      "maxima": 78,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 12
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a veneno",
+    "ca": {
+      "armadura": "manual",
+      "manual": 15,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada curta",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 6,
+        "dano": "1d6+3",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "Constituição CD 15 · 1,5 m · 1d6+3 perfurante · 7d6 veneno · metade no sucesso",
+        "ameaca": ""
+      },
+      {
+        "nome": "Besta leve",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 6,
+        "dano": "1d8+3",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "24/96 m",
+        "propriedades": "Constituição CD 15 · 96 m · 1d8+3 perfurante · 7d6 veneno · metade no sucesso",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Assassinar",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem contra quem ainda não agiu. Acertos em alvos surpresos são críticos."
+      },
+      {
+        "nome": "Evasão",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Contra efeitos de Destreza que permitam metade do dano, sucesso evita o dano e falha sofre metade."
+      },
+      {
+        "nome": "Ataque furtivo",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "1,5 m"
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 2 × Espada curta"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Assassino · Humanoide (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — Percepção passiva 13. Idiomas — Thieves' cant mais qualquer dois idiomas. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "nome": "Sacerdote",
+  "nomeOriginal": "Priest",
+  "slug": "priest",
+  "nd": "2",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Humanoide (Médio)",
+    "antecedente": "ND 2 · 450 XP",
+    "alinhamento": "Qualquer tendência",
+    "xp": 450,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 10,
+      "destreza": 10,
+      "constituicao": 12,
+      "inteligencia": 13,
+      "sabedoria": 16,
+      "carisma": 13
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "medicina": "esp",
+      "persuasao": "prof",
+      "religiao": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 27,
+      "maxima": 27,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 5
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 13,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 7.5,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Maça",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 2,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "sabedoria",
+      "tipo": "completo",
+      "nivel": 5,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 2,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Luz",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Chama sagrada",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Taumaturgia",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Curar ferimentos",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Raio guiador",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Santuário",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Restauração menor",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Arma espiritual",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Dissipar magia",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      },
+      {
+        "nome": "Guardiões espirituais",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Eminência divina",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "3d6",
+        "descricao": "3d6 radiante"
+      },
+      {
+        "nome": "Conjuração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sabedoria · CD 13 · ataque +5 · nível 5 · consulte a lista de magias."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Sacerdote · Humanoide (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — Percepção passiva 13. Idiomas — qualquer dois idiomas. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

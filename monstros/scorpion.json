@@ -1,0 +1,176 @@
+{
+  "nome": "Escorpião",
+  "nomeOriginal": "Scorpion",
+  "slug": "scorpion",
+  "nd": "0",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Besta (Miúdo)",
+    "antecedente": "ND 0 · 10 XP",
+    "alinhamento": "Imparcial",
+    "xp": 10,
+    "tamanho": "miudo",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 2,
+      "destreza": 11,
+      "constituicao": 8,
+      "inteligencia": 1,
+      "sabedoria": 8,
+      "carisma": 2
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 1,
+      "maxima": 1,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d4",
+        "atual": 1
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 11,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 3,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Ferrão",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 2,
+        "dano": "1",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "Veneno: salvaguarda de Constituição CD 9 ou 1d8 de dano de veneno (metade se passar)",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Aracnídeo pequeno de carapaça escura, duas pinças dianteiras e cauda segmentada com aguilhão venenoso.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 11 (armadura natural). Sentidos: percepção às cegas 3 m, Percepção passiva 9. Idiomas: —. ND 0. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

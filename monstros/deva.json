@@ -1,0 +1,292 @@
+{
+  "nome": "Deva",
+  "nomeOriginal": "Deva",
+  "slug": "deva",
+  "nd": "10",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Celestial (Médio)",
+    "antecedente": "ND 10 · 5.900 XP",
+    "alinhamento": "Leal e bom",
+    "xp": 5900,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 18,
+      "destreza": 18,
+      "constituicao": 18,
+      "inteligencia": 17,
+      "sabedoria": 20,
+      "carisma": 20
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "intuicao": "prof",
+      "percepcao": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 136,
+      "maxima": 136,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 16
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: radiante; concussão, cortante e perfurante de ataques não mágicos; Imunidade a condições: amedrontado, enfeitiçado, exaustão",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Maça",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "4d8",
+        "tipo": "concussão + 4d8 radiante",
+        "alcance": "1,5 m",
+        "propriedades": "Mágica",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Detectar o Bem e Mal",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Percebe aberrações, celestiais, corruptores, elementais, fadas e mortos-vivos a até 9 m, além de locais consagrados ou profanados."
+      },
+      {
+        "nome": "Comunhão",
+        "circulo": "5",
+        "tempo": "1 minuto",
+        "alcance": "Pessoal",
+        "componentes": "V, S, M",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Contata uma divindade ou representante e faz até três perguntas respondíveis com sim ou não."
+      },
+      {
+        "nome": "Reviver os Mortos",
+        "circulo": "5",
+        "tempo": "1 hora",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Devolve a vida a uma criatura morta há no máximo 10 dias com 1 PV e penalidade temporária de -4 em ataques, salvaguardas e testes."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Armas Angelicais",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com arma do deva são mágicos e causam 4d8 de dano radiante adicional ao atingir (já incluído na maça)."
+      },
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma (CD 17), requer apenas componentes verbais. À vontade: detectar o bem e mal. 1/dia cada: comunhão, reviver os mortos."
+      },
+      {
+        "nome": "Conjuração Inata: Comunhão (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura comunhão apenas com componente verbal."
+      },
+      {
+        "nome": "Conjuração Inata: Reviver os Mortos (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura reviver os mortos apenas com componente verbal."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques corpo a corpo."
+      },
+      {
+        "nome": "Toque Curativo (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "4d8+2",
+        "descricao": "Toca outra criatura, que recupera 20 (4d8 + 2) PV e é curada de qualquer maldição, doença, veneno, cegueira ou surdez."
+      },
+      {
+        "nome": "Mudar de Forma",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Transforma-se magicamente em um humanoide ou besta de ND igual ou menor que o seu, ou retorna à forma real. Mantém estatísticas mentais e capacidade de falar, assumindo CA, deslocamentos, Força, Destreza e sentidos da nova forma."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Anjo humanoide de beleza serena, pele luminosa, olhos prateados e grandes asas emplumadas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 17 (armadura natural). Deslocamento: voo 27 m. Sentidos: visão no escuro 36 m, Percepção passiva 19. Idiomas: todos, telepatia 36 m. ND 10. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

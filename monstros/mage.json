@@ -1,0 +1,387 @@
+{
+  "nome": "Mago",
+  "nomeOriginal": "Mage",
+  "slug": "mage",
+  "nd": "6",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Humanoide (qualquer raça) (Médio)",
+    "antecedente": "ND 6 · 2.300 XP",
+    "alinhamento": "Qualquer alinhamento",
+    "xp": 2300,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 9,
+      "destreza": 14,
+      "constituicao": 11,
+      "inteligencia": 17,
+      "sabedoria": 12,
+      "carisma": 11
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "prof",
+      "historia": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 40,
+      "maxima": 40,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 9
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 12,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Adaga",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d4",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m ou 6/18 m",
+        "propriedades": "Acuidade, leve, arremesso"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "completo",
+      "nivel": 9,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Raio de Fogo",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "ataque",
+        "dano": "2d10",
+        "tipo": "fogo",
+        "concentracao": false,
+        "descricao": "Ataque mágico à distância; causa dano de fogo (2d10 no 5º nível, 3d10 no 11º) e incendeia objetos inflamáveis desprotegidos."
+      },
+      {
+        "nome": "Luz",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, M",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Objeto emite luz plena em 6 m e penumbra por mais 6 m (salvaguarda de Destreza se segurado por criatura hostil)."
+      },
+      {
+        "nome": "Mãos Mágicas",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria uma mão espectral flutuante que manipula objetos leves até 4,5 kg."
+      },
+      {
+        "nome": "Prestidigitação",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "3 m",
+        "componentes": "V, S",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Pequenos truques mágicos sensoriais, limpeza ou aquecimento."
+      },
+      {
+        "nome": "Detectar Magia",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Percebe a presença de magia num raio de 9 m e pode identificar sua escola."
+      },
+      {
+        "nome": "Armadura Arcana",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "8 horas",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "CA base do alvo sem armadura torna-se 13 + modificador de Destreza."
+      },
+      {
+        "nome": "Mísseis Mágicos",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "3d4+3",
+        "tipo": "energia",
+        "concentracao": false,
+        "descricao": "Cria três dardos que acertam automaticamente, causando 1d4 + 1 de dano de energia cada."
+      },
+      {
+        "nome": "Escudo Arcano",
+        "circulo": "1",
+        "tempo": "1 reação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 rodada",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "+5 na CA até o próximo turno e imunidade a Mísseis Mágicos."
+      },
+      {
+        "nome": "Passo Nebuloso",
+        "circulo": "2",
+        "tempo": "1 ação bônus",
+        "alcance": "Pessoal",
+        "componentes": "V",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Teleporta até 9 m para um espaço desocupado visível."
+      },
+      {
+        "nome": "Sugestão",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, M",
+        "duracao": "Concentração, até 8 horas",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Salvaguarda de Sabedoria ou a criatura segue um curso de ação razoável sugerido."
+      },
+      {
+        "nome": "Contramágica",
+        "circulo": "3",
+        "tempo": "1 reação",
+        "alcance": "18 m",
+        "componentes": "S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Interrompe magia de 3º círculo ou menor automaticamente (ou teste de atributo CD 10 + círculo para superiores)."
+      },
+      {
+        "nome": "Bola de Fogo",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "45 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "destreza",
+        "dano": "8d6",
+        "tipo": "fogo",
+        "concentracao": false,
+        "descricao": "Esfera de 6 m de raio; salvaguarda de Destreza ou 8d6 de dano de fogo (metade em sucesso)."
+      },
+      {
+        "nome": "Voo",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Concede deslocamento de voo de 18 m a uma criatura voluntária."
+      },
+      {
+        "nome": "Invisibilidade Maior",
+        "circulo": "4",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "O alvo fica invisível pela duração, mesmo ao atacar ou conjurar magias."
+      },
+      {
+        "nome": "Tempestade de Gelo",
+        "circulo": "4",
+        "tempo": "1 ação",
+        "alcance": "90 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "destreza",
+        "dano": "2d8+4d6",
+        "tipo": "contundente e frio",
+        "concentracao": false,
+        "descricao": "Cilindro de 6 m de raio; salvaguarda de Destreza ou 2d8 contundente + 4d6 frio (metade em sucesso) e cria terreno difícil."
+      },
+      {
+        "nome": "Cone de Frio",
+        "circulo": "5",
+        "tempo": "1 ação",
+        "alcance": "Pessoal (cone de 18 m)",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "8d8",
+        "tipo": "frio",
+        "concentracao": false,
+        "descricao": "Cone de 18 m; salvaguarda de Constituição ou 8d8 de dano de frio (metade em sucesso)."
+      }
+    ],
+    "caracteristicas": [],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Conjurador humanoide em vestes arcanas portando foco mágico e adaga.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA 12 (15 com Armadura Arcana). Sentidos: Percepção passiva 11. Idiomas: quaisquer quatro idiomas. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

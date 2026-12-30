@@ -1,0 +1,222 @@
+{
+  "nome": "Golem de Pedra",
+  "nomeOriginal": "Stone Golem",
+  "slug": "stone-golem",
+  "nd": "10",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Constructo (Grande)",
+    "antecedente": "ND 10 · 5.900 XP",
+    "alinhamento": "Imparcial",
+    "xp": 5900,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 22,
+      "destreza": 9,
+      "constituicao": 20,
+      "inteligencia": 3,
+      "sabedoria": 11,
+      "carisma": 1
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 178,
+      "maxima": 178,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 17
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a dano: psíquico, veneno; concussão, cortante e perfurante de ataques não mágicos que não sejam de adamante; Imunidade a condições: amedrontado, enfeitiçado, envenenado, exaustão, paralisado, petrificado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Pancada",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "3d8",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "Mágica",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Forma Imutável",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "É imune a qualquer magia ou efeito que altere sua forma."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Armas Mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Seus ataques com arma são mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques de pancada."
+      },
+      {
+        "nome": "Lentidão (Recarga 5–6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "1d6",
+        "descricao": "Alvos visíveis à escolha a até 3 m fazem salvaguarda de Sabedoria CD 17 ou por 1 minuto perdem reações, têm deslocamento reduzido à metade, fazem no máximo um ataque por turno e usam apenas ação ou ação bônus (repetem no fim de cada turno)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Estátua animada maciça talhada em pedra cinzenta pesada com traços de guerreiro antigo.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 17 (armadura natural). Sentidos: visão no escuro 36 m, Percepção passiva 10. Idiomas: compreende os idiomas de seu criador, mas não fala. ND 10. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

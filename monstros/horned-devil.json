@@ -1,0 +1,228 @@
+{
+  "nome": "Diabo de Chifres",
+  "nomeOriginal": "Horned Devil",
+  "slug": "horned-devil",
+  "nd": "11",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Ínfero (Grande)",
+    "antecedente": "ND 11 · 7.200 XP",
+    "alinhamento": "Leal mau",
+    "xp": 7200,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 22,
+      "destreza": 17,
+      "constituicao": 21,
+      "inteligencia": 12,
+      "sabedoria": 16,
+      "carisma": 17
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": true,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 178,
+      "maxima": 178,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 17
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a frio; concussão, perfurante, e cortante de não mágicos ataques não feitos com prateados armas. Imunidade a fogo, veneno. Imunidade a condições — envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 6,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Forquilha",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 10,
+        "dano": "2d8+6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Cauda",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 10,
+        "dano": "1d8+6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "Constituição CD 17 · Sabedoria CD 12 · 3 m · 1d8+6 perfurante",
+        "ameaca": ""
+      },
+      {
+        "nome": "Arremessar chama",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "4d6",
+        "danoOutros": "",
+        "tipo": "fogo",
+        "alcance": "45 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Visão diabólica",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "A escuridão mágica não bloqueia sua visão no escuro."
+      },
+      {
+        "nome": "Resistência à magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem em salvaguardas contra magias e efeitos mágicos."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "3 ataques. 2 × Forquilha / 1 × Cauda"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Diabo de Chifres · Ínfero (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão no escuro 36 m, Percepção passiva 13. Idiomas — Infernal, telepatia 36 m. Voo 18 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

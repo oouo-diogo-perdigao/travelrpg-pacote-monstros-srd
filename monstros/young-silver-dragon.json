@@ -1,0 +1,212 @@
+{
+  "nome": "Dragão Prateado Jovem",
+  "nomeOriginal": "Young Silver Dragon",
+  "slug": "young-silver-dragon",
+  "nd": "9",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Dragão (Grande)",
+    "antecedente": "ND 9 · 5.000 XP",
+    "alinhamento": "Leal bom",
+    "xp": 5000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 23,
+      "destreza": 10,
+      "constituicao": 21,
+      "inteligencia": 14,
+      "sabedoria": 11,
+      "carisma": 19
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "prof",
+      "historia": "prof",
+      "percepcao": "esp",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 168,
+      "maxima": 168,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 16
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a frio",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 10,
+        "dano": "2d10+6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 10,
+        "dano": "2d6+6",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Uma mordida e duas garras."
+      },
+      {
+        "nome": "Sopros (recarga 5-6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "12d8",
+        "descricao": "Escolha um sopro. Sopro gélido, Paralyzing Constituição CD 17 · cone de 9 m · 12d8 frio · metade no sucesso · paralisado · 1 min"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Dragão Prateado Jovem · Dragão (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 9 m, visão no escuro 36 m, Percepção passiva 18. Idiomas — Comum, Dracônico. Voo 24 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

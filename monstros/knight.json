@@ -1,0 +1,223 @@
+{
+  "nome": "Cavaleiro",
+  "nomeOriginal": "Knight",
+  "slug": "knight",
+  "nd": "3",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Humanoide (qualquer raça) (Médio)",
+    "antecedente": "ND 3 · 700 XP",
+    "alinhamento": "Qualquer alinhamento",
+    "xp": 700,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 11,
+      "constituicao": 14,
+      "inteligencia": 11,
+      "sabedoria": 11,
+      "carisma": 15
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 52,
+      "maxima": 52,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 8
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Grande",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d6",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Besta Pesada",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d10",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "30/120 m",
+        "propriedades": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Bravura",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra ficar amedrontado."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques corpo a corpo."
+      },
+      {
+        "nome": "Liderança",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "curto",
+        "rolagem": "1d4",
+        "descricao": "Recarrega após descanso curto ou longo. Por 1 minuto, aliados visíveis a até 9 m que ouçam e entendam somam 1d4 a ataques e salvaguardas (termina se incapacitado)."
+      },
+      {
+        "nome": "Aparar",
+        "origem": "Reação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Soma +2 à CA contra um ataque corpo a corpo que o acertaria, se vir o atacante e empunhar arma corpo a corpo."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Guerreiro protegido por armadura de placas completa empunhando espada grande.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA 18 (armadura de placas). Sentidos: Percepção passiva 10. Idiomas: qualquer idioma (geralmente Comum). Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

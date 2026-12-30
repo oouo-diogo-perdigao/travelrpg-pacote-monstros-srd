@@ -1,0 +1,198 @@
+{
+  "nome": "Elefante",
+  "nomeOriginal": "Elephant",
+  "slug": "elephant",
+  "nd": "4",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Besta (Enorme)",
+    "antecedente": "ND 4 · 1.100 XP",
+    "alinhamento": "Imparcial",
+    "xp": 1100,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 22,
+      "destreza": 9,
+      "constituicao": 17,
+      "inteligencia": 3,
+      "sabedoria": 11,
+      "carisma": 6
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 76,
+      "maxima": 76,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d12",
+        "atual": 8
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 12,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Chifrada (Presas)",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "3d8",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Pisotear",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "3d10",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "Alvo prostrado",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Investida Esmagadora",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Se mover ao menos 6 m em linha reta em direção a uma criatura e acertá-la com Chifrada no mesmo turno, o alvo faz salvaguarda de Força CD 12 ou cai prostrado. Se cair prostrado, o elefante pode fazer um ataque de Pisotear como ação bônus."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Mamífero colossal de couro cinzento espesso, grandes orelhas, tromba preênsil e longas presas de marfim.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 12 (armadura natural). Sentidos: Percepção passiva 10. Idiomas: —. ND 4. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

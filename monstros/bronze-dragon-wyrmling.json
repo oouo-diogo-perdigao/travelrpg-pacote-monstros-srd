@@ -1,0 +1,198 @@
+{
+  "nome": "Filhote de Dragão de Bronze",
+  "nomeOriginal": "Bronze Dragon Wyrmling",
+  "slug": "bronze-dragon-wyrmling",
+  "nd": "2",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Dragão (Médio)",
+    "antecedente": "ND 2 · 450 XP",
+    "alinhamento": "Leal bom",
+    "xp": 450,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 17,
+      "destreza": 10,
+      "constituicao": 15,
+      "inteligencia": 12,
+      "sabedoria": 11,
+      "carisma": 15
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "esp",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 32,
+      "maxima": 32,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 5
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a elétrico",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 5,
+        "dano": "1d10+3",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Anfíbio",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Respira dentro e fora da água."
+      },
+      {
+        "nome": "Sopros (recarga 5-6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "3d10",
+        "descricao": "Escolha um sopro. Sopro elétrico, Repulsion Destreza CD 12 · Força CD 12 · linha de 12 m · largura de 1,5 m · cone de 9 m · 3d10 elétrico · metade no sucesso"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Filhote de Dragão de Bronze · Dragão (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 3 m, visão no escuro 18 m, Percepção passiva 14. Idiomas — Dracônico. Voo 18 m. Natação 9 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

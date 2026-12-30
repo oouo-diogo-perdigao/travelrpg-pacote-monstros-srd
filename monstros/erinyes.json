@@ -1,0 +1,234 @@
+{
+  "nome": "Erínia",
+  "nomeOriginal": "Erinyes",
+  "slug": "erinyes",
+  "nd": "12",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Corruptor (diabo) (Médio)",
+    "antecedente": "ND 12 · 8.400 XP",
+    "alinhamento": "Leal e mau",
+    "xp": 8400,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 18,
+      "destreza": 16,
+      "constituicao": 18,
+      "inteligencia": 14,
+      "sabedoria": 14,
+      "carisma": 18
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 153,
+      "maxima": 153,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 18
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: frio; concussão, cortante e perfurante de ataques não mágicos que não sejam de prata; Imunidade a dano: fogo, veneno; Imunidade a condições: envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Longa",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "3d8",
+        "tipo": "cortante + 3d8 veneno",
+        "alcance": "1,5 m",
+        "propriedades": "Versátil (1d10); mágica",
+        "ameaca": ""
+      },
+      {
+        "nome": "Arco Longo",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "3d8",
+        "tipo": "perfurante + 3d8 veneno",
+        "alcance": "45/180 m",
+        "propriedades": "Mágica; Veneno: salvaguarda de Constituição CD 14",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Armas Infernais",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com arma da erínia são mágicos e causam 13 (3d8) de dano de veneno adicional ao atingir (já incluído nos ataques)."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza três ataques."
+      },
+      {
+        "nome": "Veneno do Arco",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Alvo atingido pelo arco longo faz salvaguarda de Constituição CD 14 ou fica envenenado até ser curado por restauração menor ou magia similar."
+      },
+      {
+        "nome": "Aparar",
+        "origem": "Reação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Adiciona 4 à sua CA contra um ataque corpo a corpo que a acertaria; precisa ver o atacante e estar empunhando uma arma corpo a corpo."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Diabo guerreiro de feições severas, armadura de placas escura e grandes asas negras de penas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 18 (armadura de placas). Deslocamento: voo 18 m. Sentidos: visão verdadeira 36 m, Percepção passiva 12. Idiomas: Infernal, telepatia 36 m. ND 12. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "nome": "Povo-Lagarto",
+  "nomeOriginal": "Lizardfolk",
+  "slug": "lizardfolk",
+  "nd": "1/2",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Humanoide (povo-lagarto) (Médio)",
+    "antecedente": "ND 1/2 · 100 XP",
+    "alinhamento": "Neutro",
+    "xp": 100,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 15,
+      "destreza": 10,
+      "constituicao": 13,
+      "inteligencia": 7,
+      "sabedoria": 12,
+      "carisma": 7
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "prof",
+      "furtividade": "esp",
+      "sobrevivencia": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 22,
+      "maxima": 22,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 4
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 15,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Clava Pesada",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "contundente",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Azagaia",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m ou 9/36 m",
+        "propriedades": "Arremesso"
+      },
+      {
+        "nome": "Escudo com Espinhos",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Prender a Respiração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode prender a respiração por até 15 minutos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques corpo a corpo, cada um com uma arma diferente."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Humanoide reptiliano forte de escamas verde-oliva, crista dorsal e escudo cravado de espinhos.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA 15 (armadura natural e escudo; 13 sem escudo). Deslocamento: natação 9 m. Sentidos: Percepção passiva 13. Idiomas: Dracônico. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

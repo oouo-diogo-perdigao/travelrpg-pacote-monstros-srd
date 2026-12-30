@@ -1,0 +1,334 @@
+{
+  "nome": "Bruxa da Noite",
+  "nomeOriginal": "Night Hag",
+  "slug": "night-hag",
+  "nd": "5",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Ínfero (Médio)",
+    "antecedente": "ND 5 · 1.800 XP",
+    "alinhamento": "Neutro mau",
+    "xp": 1800,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 18,
+      "destreza": 15,
+      "constituicao": 16,
+      "inteligencia": 16,
+      "sabedoria": 14,
+      "carisma": 16
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "enganacao": "prof",
+      "intuicao": "prof",
+      "percepcao": "prof",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {
+      "enganacao": 1,
+      "intuicao": 1,
+      "percepcao": 1,
+      "furtividade": 1
+    },
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 112,
+      "maxima": 112,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 15
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a frio, fogo; concussão, perfurante, e cortante de não mágicos ataques não feitos com prateados armas. Imunidade a condições — enfeitiçado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Garras",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "2d8+4",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Detectar magia",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Mísseis mágicos",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Viagem planar",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "2/dia cada"
+      },
+      {
+        "nome": "Raio de enfraquecimento",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "2/dia cada"
+      },
+      {
+        "nome": "Sono",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "2/dia cada"
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Conjuração inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma · CD 14 · ataque +6 · consulte a lista de magias."
+      },
+      {
+        "nome": "Resistência à magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem em salvaguardas contra magias e efeitos mágicos."
+      },
+      {
+        "nome": "Itens da bruxa da noite",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "30 dias"
+      },
+      {
+        "nome": "Círculo de bruxas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Três bruxas reunidas compartilham acesso a magias."
+      },
+      {
+        "nome": "Conjuração compartilhada",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "9 m"
+      },
+      {
+        "nome": "Olho de bruxa",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "10",
+        "descricao": "18 m · 10 psíquico · cego · 24 h"
+      },
+      {
+        "nome": "Alterar forma",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Assume outra forma ou volta à forma natural."
+      },
+      {
+        "nome": "Forma etérea",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Alterna entre o plano Material e o Etéreo."
+      },
+      {
+        "nome": "Assombrar sonhos (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "1 h"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Bruxa da Noite · Ínfero (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão no escuro 36 m, Percepção passiva 16. Idiomas — Abissal, Comum, Infernal, Primordial. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

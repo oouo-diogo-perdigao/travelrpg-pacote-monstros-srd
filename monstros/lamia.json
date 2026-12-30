@@ -1,0 +1,357 @@
+{
+  "nome": "Lâmia",
+  "nomeOriginal": "Lamia",
+  "slug": "lamia",
+  "nd": "4",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Monstruosidade (Grande)",
+    "antecedente": "ND 4 · 1.100 XP",
+    "alinhamento": "Caótico e mau",
+    "xp": 1100,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 13,
+      "constituicao": 15,
+      "inteligencia": 14,
+      "sabedoria": 15,
+      "carisma": 16
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "enganacao": "esp",
+      "intuicao": "prof",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 97,
+      "maxima": 97,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 13
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 13,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Garras",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d10",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Adaga",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d4",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Toque Embriagante",
+        "atributo": "nenhum",
+        "proficiencia": "",
+        "bonus": 3,
+        "dano": "0",
+        "danoOutros": "",
+        "tipo": "maldição",
+        "alcance": "1,5 m",
+        "propriedades": "Ataque mágico corpo a corpo: amaldiçoa por 1h (desvantagem em salvaguardas de Sab e testes de atributo)"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Disfarçar-se",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Altera ilusoriamente a aparência (a lâmia pode assumir qualquer forma humanoide)."
+      },
+      {
+        "nome": "Imagem Maior",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Cria ilusão visual, sonora, olfativa e térmica em cubo de até 6 m."
+      },
+      {
+        "nome": "Enfeitiçar Pessoa",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "1 hora",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Humanoide faz salvaguarda de Sabedoria (vantagem se em combate) ou fica enfeitiçado por 1 hora."
+      },
+      {
+        "nome": "Reflexos",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria três duplicatas ilusórias que podem absorver ataques direcionados ao conjurador."
+      },
+      {
+        "nome": "Vidência",
+        "circulo": "5",
+        "tempo": "10 minutos",
+        "alcance": "Pessoal",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Observa e escuta criatura à distância no mesmo plano (salvaguarda de Sabedoria modificada por familiaridade)."
+      },
+      {
+        "nome": "Sugestão",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, M",
+        "duracao": "Concentração, até 8 horas",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Salvaguarda de Sabedoria ou a criatura segue um curso de ação razoável sugerido."
+      },
+      {
+        "nome": "Missão",
+        "circulo": "5",
+        "tempo": "1 minuto",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "30 dias",
+        "resolucao": "sabedoria",
+        "dano": "5d10",
+        "tipo": "psíquico",
+        "concentracao": false,
+        "descricao": "Salvaguarda de Sabedoria ou fica enfeitiçada para cumprir uma ordem; desobedecer causa 5d10 de dano psíquico (1/dia)."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Conjuração Inata: Enfeitiçar Pessoa (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "3/dia: conjura Enfeitiçar Pessoa (CD 13, Carisma) sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Reflexos (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "3/dia: conjura Reflexos sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Vidência (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "3/dia: conjura Vidência (CD 13, Carisma) sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Sugestão (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "3/dia: conjura Sugestão (CD 13, Carisma) sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Missão (1/dia)",
+        "origem": "Traço",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "1/dia: conjura Missão (CD 13, Carisma) sem componentes materiais."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques: um com garras e um com adaga ou Toque Embriagante."
+      },
+      {
+        "nome": "Toque Embriagante",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Ataque mágico corpo a corpo (+5): amaldiçoa o alvo por 1 hora (desvantagem em salvaguardas de Sabedoria e testes de atributo)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Monstruosidade com tronco humanoide e parte inferior de leoa, adornada com joias e adagas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Conjuração inata (CD 13, Carisma); à vontade: Disfarçar-se (qualquer humanoide), Imagem Maior. Sentidos: visão no escuro 18 m, Percepção passiva 12. Idiomas: Abissal, Comum. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

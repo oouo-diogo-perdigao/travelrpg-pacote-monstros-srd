@@ -1,0 +1,286 @@
+{
+  "nome": "Drow",
+  "nomeOriginal": "Drow",
+  "slug": "drow",
+  "nd": "1/4",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Humanoide (elfo) (Médio)",
+    "antecedente": "ND 1/4 · 50 XP",
+    "alinhamento": "Neutro e mau",
+    "xp": 50,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 10,
+      "destreza": 14,
+      "constituicao": 10,
+      "inteligencia": 11,
+      "sabedoria": 11,
+      "carisma": 12
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "prof",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 13,
+      "maxima": 13,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 3
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 15,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Curta",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Besta de Mão",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "9/36 m",
+        "propriedades": "Veneno: salvaguarda de Constituição CD 13",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Globos de Luz",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Cria até quatro luzes do tamanho de tochas que iluminam com penumbra em um raio de 3 m e podem ser movidas com ação bônus."
+      },
+      {
+        "nome": "Escuridão",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Escuridão mágica preenche uma esfera de 4,5 m de raio; visão no escuro não penetra e luzes não mágicas não iluminam."
+      },
+      {
+        "nome": "Fogo das Fadas",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "destreza",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Cubo de 6 m; criaturas que falharem na salvaguarda de Destreza brilham, não se beneficiam de invisibilidade e sofrem ataques com vantagem."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Ancestralidade Feérica",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra ser enfeitiçado e magia não pode colocá-lo para dormir."
+      },
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma (CD 11), sem componentes materiais. À vontade: globos de luz. 1/dia cada: escuridão, fogo das fadas."
+      },
+      {
+        "nome": "Conjuração Inata: Escuridão (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura escuridão sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Fogo das Fadas (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura fogo das fadas (CD 11) sem componentes materiais."
+      },
+      {
+        "nome": "Sensibilidade à Luz Solar",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sob luz solar, tem desvantagem nas jogadas de ataque e nos testes de Sabedoria (Percepção) baseados em visão."
+      },
+      {
+        "nome": "Veneno Drow",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Alvo atingido pela besta de mão faz salvaguarda de Constituição CD 13 ou fica envenenado por 1 hora; se falhar por 5 ou mais, também fica inconsciente até sofrer dano ou ser acordado com uma ação."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Elfo subterrâneo esbelto de pele cor de obsidiana, cabelos brancos e armadura leve adaptada às sombras.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 15 (camisão de malha). Sentidos: visão no escuro 36 m, Percepção passiva 12. Idiomas: Élfico, Subcomum. ND 1/4. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

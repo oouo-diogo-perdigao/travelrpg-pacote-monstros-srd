@@ -1,0 +1,219 @@
+{
+  "nome": "Veterano Meio-Dragão Vermelho",
+  "nomeOriginal": "Half-Red Dragon Veteran",
+  "slug": "half-red-dragon-veteran",
+  "nd": "5",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Humanoide (Médio)",
+    "antecedente": "ND 5 · 1.800 XP",
+    "alinhamento": "Qualquer tendência",
+    "xp": 1800,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 13,
+      "constituicao": 14,
+      "inteligencia": 10,
+      "sabedoria": 11,
+      "carisma": 10
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 2,
+    "inspiracao": false,
+    "vida": {
+      "atual": 65,
+      "maxima": 65,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 10
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a fogo",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada longa",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 5,
+        "dano": "1d8+3",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "1,5 m · 1d8+3 cortante · 1d10+3 cortante",
+        "ameaca": ""
+      },
+      {
+        "nome": "Espada curta",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 5,
+        "dano": "1d6+3",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Besta pesada",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 3,
+        "dano": "1d10+1",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "30/120 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 2 × Espada longa / 1 × Espada curta"
+      },
+      {
+        "nome": "Sopro de fogo (recarga 5-6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "7d6",
+        "descricao": "Destreza CD 15 · cone de 4,5 m · 7d6 fogo · metade no sucesso"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Veterano Meio-Dragão Vermelho · Humanoide (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 3 m, visão no escuro 18 m, Percepção passiva 12. Idiomas — Comum, Dracônico. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

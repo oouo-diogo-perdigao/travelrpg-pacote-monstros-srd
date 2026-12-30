@@ -1,0 +1,194 @@
+{
+  "nome": "Múmia",
+  "nomeOriginal": "Mummy",
+  "slug": "mummy",
+  "nd": "3",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Morto-vivo (Médio)",
+    "antecedente": "ND 3 · 700 XP",
+    "alinhamento": "Leal e mau",
+    "xp": 700,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 8,
+      "constituicao": 15,
+      "inteligencia": 6,
+      "sabedoria": 10,
+      "carisma": 12
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 58,
+      "maxima": 58,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 9
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: contundente, perfurante e cortante de ataques não mágicos; Imunidade a dano: necrótico, veneno; Imunidade a condições: amedrontado, enfeitiçado, envenenado, exaustão, paralisado; Vulnerabilidade: fogo",
+    "ca": {
+      "armadura": "manual",
+      "manual": 11,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 6,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Punho Apodrecido",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d6",
+        "danoOutros": "3d6",
+        "tipo": "contundente + 3d6 necrótico",
+        "alcance": "1,5 m",
+        "propriedades": "Salvaguarda de Con CD 12 ou podridão da múmia (sem cura; -3d6 PV máx. a cada 24h)"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Usa Olhar Terrível e realiza um ataque com Punho Apodrecido."
+      },
+      {
+        "nome": "Olhar Terrível",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Alvo visível a até 18 m que a veja faz salvaguarda de Sabedoria CD 11 ou fica amedrontado até o fim do próximo turno da múmia (paralisado se falhar por 5+). Sucesso dá imunidade por 24h a múmias comuns."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Cadáver preservado e envolvido em faixas funerárias ressecadas impregnadas de poeira antiga.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos: visão no escuro 18 m, Percepção passiva 10. Idiomas: os idiomas que conhecia em vida. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

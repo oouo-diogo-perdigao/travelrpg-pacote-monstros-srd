@@ -1,0 +1,420 @@
+{
+  "nome": "Solar",
+  "nomeOriginal": "Solar",
+  "slug": "solar",
+  "nd": "21",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 20,
+    "especie": "Celestial (Grande)",
+    "antecedente": "ND 21 · 33.000 XP",
+    "alinhamento": "Leal e bom",
+    "xp": 33000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 26,
+      "destreza": 22,
+      "constituicao": 26,
+      "inteligencia": 25,
+      "sabedoria": 25,
+      "carisma": 30
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "prof"
+    },
+    "periciaOutros": {
+      "percepcao": 1
+    },
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 243,
+      "maxima": 243,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 18
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: radiante; concussão, cortante e perfurante de ataques não mágicos; Imunidade a dano: necrótico, veneno; Imunidade a condições: amedrontado, enfeitiçado, envenenado, exaustão",
+    "ca": {
+      "armadura": "manual",
+      "manual": 21,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 15,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Grande",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "4d6",
+        "danoOutros": "6d8",
+        "tipo": "cortante + 6d8 radiante",
+        "alcance": "1,5 m",
+        "propriedades": "Mágica",
+        "ameaca": ""
+      },
+      {
+        "nome": "Arco Longo Matador",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "2d8",
+        "danoOutros": "6d8",
+        "tipo": "perfurante + 6d8 radiante",
+        "alcance": "45/180 m",
+        "propriedades": "Mágica; alvo com 190 PV ou menos faz salvaguarda de Constituição CD 15 ou morre",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 1,
+      "ataqueOutros": 1
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Detectar o Bem e Mal",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Percebe aberrações, celestiais, corruptores, elementais, fadas e mortos-vivos a até 9 m, além de locais consagrados ou profanados."
+      },
+      {
+        "nome": "Invisibilidade",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Fica invisível (apenas em si mesmo) até atacar ou conjurar uma magia."
+      },
+      {
+        "nome": "Barreira de Lâminas",
+        "circulo": "6",
+        "tempo": "1 ação",
+        "alcance": "27 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "destreza",
+        "dano": "6d10",
+        "tipo": "cortante",
+        "concentracao": true,
+        "descricao": "Cria muralha de lâminas giratórias (até 30 m de comprimento ou anel de 18 m de diâmetro); salvaguarda de Destreza ou sofre 6d10 de dano cortante (metade se passar)."
+      },
+      {
+        "nome": "Dissipar o Bem e Mal",
+        "circulo": "5",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "carisma",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Impõe desvantagem a ataques de celestiais, elementais, fadas, corruptores e mortos-vivos e permite encerrar encantamentos ou tentar banir uma dessas criaturas."
+      },
+      {
+        "nome": "Ressurreição",
+        "circulo": "7",
+        "tempo": "1 hora",
+        "alcance": "Toque",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Devolve a vida a uma criatura morta há até 100 anos (que não tenha morrido de velhice), restaurando todos os PV e partes perdidas."
+      },
+      {
+        "nome": "Comunhão",
+        "circulo": "5",
+        "tempo": "1 minuto",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Contata uma divindade ou representante divino e faz até três perguntas respondíveis com sim ou não."
+      },
+      {
+        "nome": "Controlar o Clima",
+        "circulo": "8",
+        "tempo": "10 minutos",
+        "alcance": "Pessoal (raio de 7,5 km)",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 8 horas",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Altera gradualmente precipitação, temperatura e vento em um raio de 7,5 km."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Armas Angelicais",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Seus ataques com arma são mágicos e causam 6d8 de dano radiante adicional ao atingir (já incluído nos ataques)."
+      },
+      {
+        "nome": "Percepção Divina",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sabe automaticamente se ouvir uma mentira."
+      },
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma (CD 25), sem componentes materiais. À vontade: detectar o bem e mal, invisibilidade (em si mesmo). 3/dia cada: barreira de lâminas, dissipar o bem e mal, ressurreição. 1/dia cada: comunhão, controlar o clima."
+      },
+      {
+        "nome": "Conjuração Inata: Barreira de Lâminas (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura barreira de lâminas (CD 25) sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Dissipar o Bem e Mal (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura dissipar o bem e mal (CD 25) sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Ressurreição (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura ressurreição sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Comunhão (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura comunhão sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Controlar o Clima (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura controlar o clima sem componentes materiais."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques com espada grande."
+      },
+      {
+        "nome": "Espada Voadora",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Solta sua espada grande para pairar magicamente a até 1,5 m. Como ação bônus, pode comandá-la a voar até 15 m e fazer um ataque ou retornar às suas mãos; cai se o solar morrer."
+      },
+      {
+        "nome": "Toque Curativo (4/dia)",
+        "origem": "Ação",
+        "atual": 4,
+        "maximo": 4,
+        "recarga": "longo",
+        "rolagem": "8d8+4",
+        "descricao": "Toca outra criatura, que recupera 40 (8d8 + 4) PV e é curada de qualquer maldição, doença, veneno, cegueira ou surdez."
+      },
+      {
+        "nome": "Teleporte",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Teletransporta-se magicamente com todo o equipamento até 36 m para um espaço desocupado visível."
+      },
+      {
+        "nome": "Explosão Abrasadora (Custa 2 Ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "4d6+4d6",
+        "descricao": "Criaturas à escolha a até 3 m fazem salvaguarda de Destreza CD 23 ou sofrem 14 (4d6) de dano de fogo mais 14 (4d6) de dano radiante (metade se passar)."
+      },
+      {
+        "nome": "Olhar Cegante (Custa 3 Ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Um alvo visível a até 9 m que possa vê-lo faz salvaguarda de Constituição CD 15 ou fica cego até ser curado por magia como restauração menor."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Anjo imponente de pele metálica luminosa, olhos de prata flamejante, duas asas brancas colossais e espada solar radiante.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 21 (armadura natural). Deslocamento: voo 45 m. Sentidos: visão verdadeira 36 m, Percepção passiva 24. Idiomas: todos, telepatia 36 m. Salvaguardas do bloco (BP +7): Int +14, Sab +14, Car +17 (ficha limita nível 20/BP +6). Ações lendárias: 3 por rodada. ND 21. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

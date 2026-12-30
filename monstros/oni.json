@@ -1,0 +1,317 @@
+{
+  "nome": "Oni",
+  "nomeOriginal": "Oni",
+  "slug": "oni",
+  "nd": "7",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Gigante (Grande)",
+    "antecedente": "ND 7 · 2.900 XP",
+    "alinhamento": "Leal mau",
+    "xp": 2900,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 19,
+      "destreza": 11,
+      "constituicao": 16,
+      "inteligencia": 14,
+      "sabedoria": 12,
+      "carisma": 15
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "prof",
+      "enganacao": "esp",
+      "percepcao": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 110,
+      "maxima": 110,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 13
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 16,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "1d8+4",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Glaive",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 7,
+        "dano": "2d10+4",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "3 m",
+        "propriedades": "3 m · 2d10+4 cortante · 1d10+4 cortante",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Escuridão",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Invisibilidade",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Enfeitiçar pessoa",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "1/dia cada"
+      },
+      {
+        "nome": "Cone de frio",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "1/dia cada"
+      },
+      {
+        "nome": "Forma gasosa",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "1/dia cada"
+      },
+      {
+        "nome": "Sono",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "1/dia cada"
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Conjuração inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma · CD 13 · consulte a lista de magias."
+      },
+      {
+        "nome": "Armas mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com armas contam como mágicos."
+      },
+      {
+        "nome": "Regeneração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Recupera PV no início do turno, salvo se a regeneração estiver suprimida. 10 PV."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques."
+      },
+      {
+        "nome": "Alterar forma",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Assume outra forma ou volta à forma natural."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Oni · Gigante (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão no escuro 18 m, Percepção passiva 14. Idiomas — Comum, Gigante. Voo 9 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

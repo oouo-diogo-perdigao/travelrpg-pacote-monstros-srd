@@ -1,0 +1,207 @@
+{
+  "nome": "Verme Púrpura",
+  "nomeOriginal": "Purple Worm",
+  "slug": "purple-worm",
+  "nd": "15",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Monstruosidade (Colossal)",
+    "antecedente": "ND 15 · 13.000 XP",
+    "alinhamento": "Sem alinhamento",
+    "xp": 13000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 28,
+      "destreza": 7,
+      "constituicao": 22,
+      "inteligencia": 1,
+      "sabedoria": 8,
+      "carisma": 4
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 247,
+      "maxima": 247,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d20",
+        "atual": 15
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 15,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 14,
+        "dano": "3d8+9",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "Destreza CD 19 · Constituição CD 21 · 3 m · 6 m · 3d8+9 perfurante · 6d6 ácido · cego · caído · impedido",
+        "ameaca": ""
+      },
+      {
+        "nome": "Ferrão caudal",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 14,
+        "dano": "3d6+9",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "Constituição CD 19 · 3 m · 3d6+9 perfurante · 12d6 veneno · metade no sucesso",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Escavador",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "3 m"
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 1 × Mordida / 1 × Ferrão"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Verme Púrpura · Monstruosidade (Colossal)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 9 m, sentido sísmico 18 m, Percepção passiva 9. Idiomas — —. Escavação 9 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

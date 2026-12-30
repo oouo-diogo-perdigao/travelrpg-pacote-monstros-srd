@@ -1,0 +1,403 @@
+{
+  "nome": "Naga Guardiã",
+  "nomeOriginal": "Guardian Naga",
+  "slug": "guardian-naga",
+  "nd": "10",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 9,
+    "especie": "Monstruosidade (Grande)",
+    "antecedente": "ND 10 · 5.900 XP",
+    "alinhamento": "Leal bom",
+    "xp": 5900,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 19,
+      "destreza": 18,
+      "constituicao": 16,
+      "inteligencia": 16,
+      "sabedoria": 19,
+      "carisma": 18
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 127,
+      "maxima": 127,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 15
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a veneno. Imunidade a condições — enfeitiçado, envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 8,
+        "dano": "1d8+4",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "Constituição CD 15 · 3 m · 1d8+4 perfurante · 10d8 veneno · metade no sucesso",
+        "ameaca": ""
+      },
+      {
+        "nome": "Cuspir veneno",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 8,
+        "dano": "10d8",
+        "danoOutros": "",
+        "tipo": "veneno",
+        "alcance": "4,5/9 m",
+        "propriedades": "Constituição CD 15 · 9 m · 10d8 veneno · metade no sucesso",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "sabedoria",
+      "tipo": "completo",
+      "nivel": 11,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 2,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Consertar",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Chama sagrada",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Taumaturgia",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Comando",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Curar ferimentos",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Escudo da fé",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Acalmar emoções",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Imobilizar pessoa",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Rogar maldição",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      },
+      {
+        "nome": "Clarividência",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      },
+      {
+        "nome": "Banimento",
+        "circulo": "4",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 4"
+      },
+      {
+        "nome": "Movimentação livre",
+        "circulo": "4",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 4"
+      },
+      {
+        "nome": "Coluna de chamas",
+        "circulo": "5",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 5"
+      },
+      {
+        "nome": "Missão",
+        "circulo": "5",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 5"
+      },
+      {
+        "nome": "Visão verdadeira",
+        "circulo": "6",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 6"
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Rejuvenescimento",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "6 dias"
+      },
+      {
+        "nome": "Conjuração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sabedoria · CD 16 · ataque +8 · nível 11 · consulte a lista de magias."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Naga Guardiã · Monstruosidade (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão no escuro 18 m, Percepção passiva 14. Idiomas — Celestial, Comum. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

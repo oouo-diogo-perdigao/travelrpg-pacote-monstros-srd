@@ -1,0 +1,196 @@
+{
+  "nome": "Mamute",
+  "nomeOriginal": "Mammoth",
+  "slug": "mammoth",
+  "nd": "6",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Besta (Enorme)",
+    "antecedente": "ND 6 · 2.300 XP",
+    "alinhamento": "Sem alinhamento",
+    "xp": 2300,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 24,
+      "destreza": 9,
+      "constituicao": 21,
+      "inteligencia": 3,
+      "sabedoria": 11,
+      "carisma": 6
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 126,
+      "maxima": 126,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d12",
+        "atual": 11
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 13,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Presas",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "4d8",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "Ativa Investida Atropeladora após movimento de 6 m"
+      },
+      {
+        "nome": "Pisotear",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "4d10",
+        "danoOutros": "",
+        "tipo": "contundente",
+        "alcance": "1,5 m",
+        "propriedades": "Apenas contra criatura caída"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Investida Atropeladora",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Se mover ao menos 6 m em linha reta até uma criatura e acertar com presas no mesmo turno, o alvo faz salvaguarda de Força CD 18 ou fica caído; se cair, pode usar Pisotear como ação bônus."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Besta colossal coberta por pelagem marrom espessa com longas presas recurvadas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos: Percepção passiva 10. Idiomas: —. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

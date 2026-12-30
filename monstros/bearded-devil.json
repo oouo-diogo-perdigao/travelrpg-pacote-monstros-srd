@@ -1,0 +1,225 @@
+{
+  "nome": "Diabo Barbado",
+  "nomeOriginal": "Bearded Devil",
+  "slug": "bearded-devil",
+  "nd": "3",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Ínfero (Médio)",
+    "antecedente": "ND 3 · 700 XP",
+    "alinhamento": "Leal mau",
+    "xp": 700,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 15,
+      "constituicao": 15,
+      "inteligencia": 9,
+      "sabedoria": 11,
+      "carisma": 11
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 52,
+      "maxima": 52,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 8
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência a frio; concussão, perfurante, e cortante de não mágicos ataques não feitos com prateados armas. Imunidade a fogo, veneno. Imunidade a condições — envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 13,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Barba",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 5,
+        "dano": "1d8+2",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "Constituição CD 12 · 1,5 m · 1d8+2 perfurante · envenenado · 1 min",
+        "ameaca": ""
+      },
+      {
+        "nome": "Glaive",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 5,
+        "dano": "1d10+3",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "3 m",
+        "propriedades": "Constituição CD 12 · Sabedoria CD 12 · 3 m · 1d10+3 cortante",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Visão diabólica",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "A escuridão mágica não bloqueia sua visão no escuro."
+      },
+      {
+        "nome": "Resistência à magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem em salvaguardas contra magias e efeitos mágicos."
+      },
+      {
+        "nome": "Firmeza",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "9 m · amedrontado"
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 1 × Barba / 1 × Glaive"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Diabo Barbado · Ínfero (Médio)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão no escuro 36 m, Percepção passiva 10. Idiomas — Infernal, telepatia 36 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

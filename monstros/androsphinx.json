@@ -1,0 +1,449 @@
+{
+  "nome": "Androesfinge",
+  "nomeOriginal": "Androsphinx",
+  "slug": "androsphinx",
+  "nd": "17",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 17,
+    "especie": "Monstruosidade (Grande)",
+    "antecedente": "ND 17 · 18.000 XP",
+    "alinhamento": "Leal neutro",
+    "xp": 18000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 22,
+      "destreza": 10,
+      "constituicao": 20,
+      "inteligencia": 16,
+      "sabedoria": 18,
+      "carisma": 23
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "prof",
+      "percepcao": "prof",
+      "religiao": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 199,
+      "maxima": 199,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 19
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a psíquico; concussão, perfurante, e cortante de não mágicos ataques. Imunidade a condições — enfeitiçado, amedrontado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 12,
+        "dano": "2d10+6",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "sabedoria",
+      "tipo": "completo",
+      "nivel": 12,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 2,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Chama sagrada",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Estabilizar",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Taumaturgia",
+        "circulo": "0",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "À vontade"
+      },
+      {
+        "nome": "Comando",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Detectar o bem e o mal",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Detectar magia",
+        "circulo": "1",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 1"
+      },
+      {
+        "nome": "Restauração menor",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Zona da verdade",
+        "circulo": "2",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 2"
+      },
+      {
+        "nome": "Dissipar magia",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      },
+      {
+        "nome": "Idiomas",
+        "circulo": "3",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 3"
+      },
+      {
+        "nome": "Banimento",
+        "circulo": "4",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 4"
+      },
+      {
+        "nome": "Movimentação livre",
+        "circulo": "4",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 4"
+      },
+      {
+        "nome": "Coluna de chamas",
+        "circulo": "5",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 5"
+      },
+      {
+        "nome": "Restauração maior",
+        "circulo": "5",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 5"
+      },
+      {
+        "nome": "Banquete de heróis",
+        "circulo": "6",
+        "tempo": "",
+        "alcance": "",
+        "componentes": "",
+        "duracao": "",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Círculo 6"
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Insondável",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Resiste a leitura de pensamentos e adivinhação."
+      },
+      {
+        "nome": "Armas mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com armas contam como mágicos."
+      },
+      {
+        "nome": "Conjuração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sabedoria · CD 18 · ataque +10 · nível 12 · consulte a lista de magias."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "2 ataques. 2 × Garra"
+      },
+      {
+        "nome": "Rugido (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "8d10",
+        "descricao": "Sabedoria CD 18 · Constituição CD 18 · 150 m · 8d10 trovejante · metade no sucesso · surdo · amedrontado · paralisado · caído · 1 min"
+      },
+      {
+        "nome": "Ataque de garra",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Faz um ataque de garra."
+      },
+      {
+        "nome": "Teleporte (2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vai com o equipamento a um espaço livre que possa ver. 36 m"
+      },
+      {
+        "nome": "Conjurar magia (3 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Conjura uma magia da lista disponível."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Androesfinge · Monstruosidade (Grande)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — visão verdadeira 36 m, Percepção passiva 20. Idiomas — Comum, Sphinx. Voo 18 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

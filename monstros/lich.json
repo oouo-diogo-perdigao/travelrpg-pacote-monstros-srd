@@ -1,0 +1,588 @@
+{
+  "nome": "Lich",
+  "nomeOriginal": "Lich",
+  "slug": "lich",
+  "nd": "21",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 20,
+    "especie": "Morto-vivo (Médio)",
+    "antecedente": "ND 21 · 33.000 XP",
+    "alinhamento": "Qualquer alinhamento mau",
+    "xp": 33000,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 11,
+      "destreza": 16,
+      "constituicao": 16,
+      "inteligencia": 20,
+      "sabedoria": 14,
+      "carisma": 16
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "esp",
+      "historia": "prof",
+      "intuicao": "prof",
+      "percepcao": "prof"
+    },
+    "periciaOutros": {
+      "arcanismo": 1,
+      "historia": 1,
+      "intuicao": 1,
+      "percepcao": 1
+    },
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 135,
+      "maxima": 135,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 18
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: elétrico, frio, necrótico; Imunidade a dano: veneno; contundente, perfurante e cortante de ataques não mágicos; Imunidade a condições: amedrontado, enfeitiçado, envenenado, exaustão, paralisado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 17,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Toque Paralisante",
+        "atributo": "nenhum",
+        "proficiencia": "",
+        "bonus": 6,
+        "dano": "3d6",
+        "danoOutros": "",
+        "tipo": "frio",
+        "alcance": "1,5 m",
+        "propriedades": "Ataque mágico corpo a corpo; salvaguarda de Con CD 18 ou paralisado por 1 minuto"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "completo",
+      "nivel": 18,
+      "cdOutros": 1,
+      "ataqueOutros": 1
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 1,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 1,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Mãos Mágicas",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria uma mão espectral flutuante que manipula objetos leves até 4,5 kg."
+      },
+      {
+        "nome": "Prestidigitação",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "3 m",
+        "componentes": "V, S",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Pequenos truques mágicos sensoriais, limpeza ou aquecimento."
+      },
+      {
+        "nome": "Raio de Gelo",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "ataque",
+        "dano": "4d8",
+        "tipo": "frio",
+        "concentracao": false,
+        "descricao": "Ataque mágico à distância; causa 4d8 de dano de frio (no 17º nível) e reduz deslocamento do alvo em 3 m até o próximo turno."
+      },
+      {
+        "nome": "Detectar Magia",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Percebe a presença de magia num raio de 9 m e pode identificar sua escola."
+      },
+      {
+        "nome": "Mísseis Mágicos",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "3d4+3",
+        "tipo": "energia",
+        "concentracao": false,
+        "descricao": "Cria três dardos que acertam automaticamente, causando 1d4 + 1 de dano de energia cada."
+      },
+      {
+        "nome": "Escudo Arcano",
+        "circulo": "1",
+        "tempo": "1 reação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 rodada",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "+5 na CA até o próximo turno e imunidade a Mísseis Mágicos."
+      },
+      {
+        "nome": "Onda Trovejante",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal (cubo de 4,5 m)",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "2d8",
+        "tipo": "trovejante",
+        "concentracao": false,
+        "descricao": "Cubo de 4,5 m; salvaguarda de Constituição ou 2d8 de dano trovejante e empurrado 3 m (metade em sucesso)."
+      },
+      {
+        "nome": "Flecha Ácida",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "27 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "ataque",
+        "dano": "4d4",
+        "tipo": "ácido",
+        "concentracao": false,
+        "descricao": "Ataque mágico à distância; causa 4d4 de dano de ácido no impacto e 2d4 no fim do próximo turno do alvo (metade se errar, sem dano contínuo)."
+      },
+      {
+        "nome": "Detectar Pensamentos",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Lê pensamentos superficiais de criaturas em 9 m; sondagem profunda permite salvaguarda de Sabedoria."
+      },
+      {
+        "nome": "Invisibilidade",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "O alvo fica invisível até atacar ou conjurar uma magia."
+      },
+      {
+        "nome": "Reflexos",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria três duplicatas ilusórias que podem absorver ataques direcionados ao conjurador."
+      },
+      {
+        "nome": "Animar Mortos",
+        "circulo": "3",
+        "tempo": "1 minuto",
+        "alcance": "3 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria um esqueleto ou zumbi a partir de ossos ou um cadáver humanoide sob seu controle por 24 horas."
+      },
+      {
+        "nome": "Contramágica",
+        "circulo": "3",
+        "tempo": "1 reação",
+        "alcance": "18 m",
+        "componentes": "S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Interrompe magia de 3º círculo ou menor automaticamente (ou teste de atributo CD 10 + círculo para superiores)."
+      },
+      {
+        "nome": "Dissipar Magia",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Encerra magias de 3º círculo ou menor no alvo (ou teste para círculos maiores)."
+      },
+      {
+        "nome": "Bola de Fogo",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "45 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "destreza",
+        "dano": "8d6",
+        "tipo": "fogo",
+        "concentracao": false,
+        "descricao": "Esfera de 6 m de raio; salvaguarda de Destreza ou 8d6 de dano de fogo (metade em sucesso)."
+      },
+      {
+        "nome": "Malogro",
+        "circulo": "4",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "8d8",
+        "tipo": "necrótico",
+        "concentracao": false,
+        "descricao": "Salvaguarda de Constituição; causa 8d8 de dano necrótico (metade em sucesso). Não afeta mortos-vivos ou constructos."
+      },
+      {
+        "nome": "Porta Dimensional",
+        "circulo": "4",
+        "tempo": "1 ação",
+        "alcance": "150 m",
+        "componentes": "V",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Teleporta o conjurador e até uma criatura voluntária para local visível ou conhecido até 150 m."
+      },
+      {
+        "nome": "Névoa Mortal",
+        "circulo": "5",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "constituicao",
+        "dano": "5d8",
+        "tipo": "veneno",
+        "concentracao": true,
+        "descricao": "Esfera de 6 m de raio de névoa venenosa que se afasta 3 m por turno. Salvaguarda de Constituição ou 5d8 de dano de veneno (metade em sucesso)."
+      },
+      {
+        "nome": "Vidência",
+        "circulo": "5",
+        "tempo": "10 minutos",
+        "alcance": "Pessoal",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Observa e escuta criatura à distância no mesmo plano (salvaguarda de Sabedoria modificada por familiaridade)."
+      },
+      {
+        "nome": "Desintegrar",
+        "circulo": "6",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "destreza",
+        "dano": "10d6+40",
+        "tipo": "energia",
+        "concentracao": false,
+        "descricao": "Salvaguarda de Destreza; 10d6 + 40 de dano de energia se falhar (reduzido a pó se chegar a 0 PV)."
+      },
+      {
+        "nome": "Globo de Invulnerabilidade",
+        "circulo": "6",
+        "tempo": "1 ação",
+        "alcance": "Pessoal (raio de 3 m)",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Barreira imóvel de 3 m de raio que bloqueia magias de 5º círculo ou inferior lançadas de fora."
+      },
+      {
+        "nome": "Dedo da Morte",
+        "circulo": "7",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "7d8+30",
+        "tipo": "necrótico",
+        "concentracao": false,
+        "descricao": "Salvaguarda de Constituição; 7d8 + 30 de dano necrótico (metade em sucesso). Humanoide morto ergue-se como zumbi."
+      },
+      {
+        "nome": "Viagem Planar",
+        "circulo": "7",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "carisma",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Transporta até 8 criaturas voluntárias para outro plano, ou bane um alvo hostil com ataque mágico + salvaguarda de Carisma."
+      },
+      {
+        "nome": "Dominar Monstro",
+        "circulo": "8",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "sabedoria",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Salvaguarda de Sabedoria ou a criatura fica enfeitiçada e obedece comandos telepáticos."
+      },
+      {
+        "nome": "Palavra de Poder: Atordoar",
+        "circulo": "8",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Atordoa criatura com 150 PV ou menos (salvaguarda de Constituição ao fim de cada turno)."
+      },
+      {
+        "nome": "Palavra de Poder: Matar",
+        "circulo": "9",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Mata instantaneamente uma criatura visível com 100 PV ou menos."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Resistência Lendária",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "3/dia: se falhar em uma salvaguarda, pode escolher ter sucesso."
+      },
+      {
+        "nome": "Rejuvenescimento",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Se possuir filactério, um lich destruído ganha novo corpo a até 1,5 m dele em 1d10 dias com todos os PV."
+      },
+      {
+        "nome": "Resistência à Expulsão",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra efeitos que expulsem mortos-vivos."
+      },
+      {
+        "nome": "Truque (Lendária)",
+        "origem": "Ação lendária",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Possui 3 ações lendárias por rodada. Conjura um truque."
+      },
+      {
+        "nome": "Toque Paralisante (Lendária, 2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Custa 2 ações. Usa Toque Paralisante."
+      },
+      {
+        "nome": "Olhar Amedrontador (Lendária, 2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Custa 2 ações. Alvo visível a até 3 m faz salvaguarda de Sabedoria CD 18 ou fica amedrontado por 1 minuto (repete ao fim do turno; imune por 24h após passar)."
+      },
+      {
+        "nome": "Romper Vida (Lendária, 3 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "6d6",
+        "descricao": "Custa 3 ações. Criaturas vivas a até 6 m fazem salvaguarda de Constituição CD 18 ou sofrem 6d6 de dano necrótico (metade em sucesso)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Arcano esquelético envolto em mantos reais em decomposição, com pontos de luz fria nas órbitas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Salvaguardas reais (BP +7): Con +10, Int +12, Sab +9. Sentidos: visão verdadeira 36 m, Percepção passiva 19. Idiomas: Comum mais até cinco outros idiomas. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

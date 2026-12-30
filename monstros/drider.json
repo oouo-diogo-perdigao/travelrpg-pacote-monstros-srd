@@ -1,0 +1,316 @@
+{
+  "nome": "Drider",
+  "nomeOriginal": "Drider",
+  "slug": "drider",
+  "nd": "6",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 5,
+    "especie": "Monstruosidade (Grande)",
+    "antecedente": "ND 6 · 2.300 XP",
+    "alinhamento": "Caótico e mau",
+    "xp": 2300,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 16,
+      "destreza": 16,
+      "constituicao": 18,
+      "inteligencia": 13,
+      "sabedoria": 14,
+      "carisma": 12
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "prof",
+      "furtividade": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 123,
+      "maxima": 123,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 13
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 19,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 6,
+        "dano": "1d4",
+        "danoOutros": "2d8",
+        "tipo": "perfurante + 2d8 veneno",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Espada Longa",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "Versátil (1d10)",
+        "ameaca": ""
+      },
+      {
+        "nome": "Arco Longo",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "1d8",
+        "tipo": "perfurante + 1d8 veneno",
+        "alcance": "45/180 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "sabedoria",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Globos de Luz",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "36 m",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Cria até quatro luzes do tamanho de tochas que iluminam com penumbra em um raio de 3 m e podem ser movidas com ação bônus."
+      },
+      {
+        "nome": "Escuridão",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, M",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Escuridão mágica preenche uma esfera de 4,5 m de raio; visão no escuro não penetra e luzes não mágicas não iluminam."
+      },
+      {
+        "nome": "Fogo das Fadas",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "destreza",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Cubo de 6 m; criaturas que falharem na salvaguarda de Destreza brilham, não se beneficiam de invisibilidade e sofrem ataques com vantagem."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Ancestralidade Feérica",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra ser enfeitiçado e magia não pode colocá-lo para dormir."
+      },
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sabedoria (CD 13), sem componentes materiais. À vontade: globos de luz. 1/dia cada: escuridão, fogo das fadas."
+      },
+      {
+        "nome": "Conjuração Inata: Escuridão (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura escuridão sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Fogo das Fadas (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura fogo das fadas (CD 13) sem componentes materiais."
+      },
+      {
+        "nome": "Escalada Aracnídea",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode escalar superfícies difíceis, inclusive de cabeça para baixo em tetos, sem precisar fazer testes de atributo."
+      },
+      {
+        "nome": "Sensibilidade à Luz Solar",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sob luz solar, tem desvantagem nas jogadas de ataque e nos testes de Sabedoria (Percepção) baseados em visão."
+      },
+      {
+        "nome": "Andar em Teia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Ignora restrições de movimento causadas por teias."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza três ataques com espada longa ou arco longo; pode substituir um deles por um ataque de mordida."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Monstro híbrido com torso de elfo drow unido ao abdômen e oito patas negras de aranha gigante.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 19 (armadura natural). Deslocamento: escalada 9 m. Sentidos: visão no escuro 36 m, Percepção passiva 15. Idiomas: Élfico, Subcomum. ND 6. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

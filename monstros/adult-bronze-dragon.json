@@ -1,0 +1,286 @@
+{
+  "nome": "Dragão de Bronze Adulto",
+  "nomeOriginal": "Adult Bronze Dragon",
+  "slug": "adult-bronze-dragon",
+  "nd": "15",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Dragão (Enorme)",
+    "antecedente": "ND 15 · 13.000 XP",
+    "alinhamento": "Leal bom",
+    "xp": 13000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 25,
+      "destreza": 10,
+      "constituicao": 23,
+      "inteligencia": 16,
+      "sabedoria": 15,
+      "carisma": 19
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "intuicao": "prof",
+      "percepcao": "esp",
+      "furtividade": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 212,
+      "maxima": 212,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d12",
+        "atual": 17
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a elétrico",
+    "ca": {
+      "armadura": "manual",
+      "manual": 19,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 12,
+        "dano": "2d10+7",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 12,
+        "dano": "2d6+7",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Cauda",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 12,
+        "dano": "2d8+7",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "4,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Anfíbio",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Respira dentro e fora da água."
+      },
+      {
+        "nome": "Resistência lendária (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Pode transformar uma falha em salvaguarda em sucesso."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Uma mordida e duas garras. Pode usar Presença aterradora antes."
+      },
+      {
+        "nome": "Presença aterradora",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Aplica medo em alvos escolhidos. Repita o teste ao fim de cada turno. Sucesso concede imunidade por 24 h. Sabedoria CD 17 · 36 m · amedrontado · 1 min"
+      },
+      {
+        "nome": "Sopros (recarga 5-6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "12d10",
+        "descricao": "Escolha um sopro. Sopro elétrico, Repulsion Destreza CD 19 · Força CD 19 · linha de 27 m · largura de 1,5 m · cone de 9 m · 12d10 elétrico · metade no sucesso"
+      },
+      {
+        "nome": "Alterar forma",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Assume outra forma ou volta à forma natural."
+      },
+      {
+        "nome": "Detectar",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Faz um teste de Sabedoria (Percepção)."
+      },
+      {
+        "nome": "Ataque de cauda",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Faz um ataque com a cauda."
+      },
+      {
+        "nome": "Ataque de asas (2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "2d6+7",
+        "descricao": "Bate as asas, derruba e fere quem falhar e pode voar até metade do deslocamento de voo. Destreza CD 20 · 3 m · 2d6+7 concussão · caído"
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Dragão de Bronze Adulto · Dragão (Enorme)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 18 m, visão no escuro 36 m, Percepção passiva 22. Idiomas — Comum, Dracônico. Voo 24 m. Natação 12 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

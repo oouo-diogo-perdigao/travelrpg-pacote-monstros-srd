@@ -1,0 +1,320 @@
+{
+  "nome": "Druida",
+  "nomeOriginal": "Druid",
+  "slug": "druid",
+  "nd": "2",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Humanoide (qualquer raça) (Médio)",
+    "antecedente": "ND 2 · 450 XP",
+    "alinhamento": "Qualquer alinhamento",
+    "xp": 450,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 10,
+      "destreza": 12,
+      "constituicao": 13,
+      "inteligencia": 12,
+      "sabedoria": 15,
+      "carisma": 11
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "medicina": "prof",
+      "natureza": "prof",
+      "percepcao": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 27,
+      "maxima": 27,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 5
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 11,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Bordão",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d6",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "Versátil (1d8)",
+        "ameaca": ""
+      },
+      {
+        "nome": "Bordão (Bordão Místico)",
+        "atributo": "sabedoria",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "Mágica; usa Sabedoria",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "sabedoria",
+      "tipo": "completo",
+      "nivel": 4,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 4,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 3,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Druidismo",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria pequenos efeitos naturais inofensivos, prevê o clima por 24 horas, faz flores desabrocharem ou acende/apaga pequenas chamas."
+      },
+      {
+        "nome": "Produzir Chamas",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "10 minutos",
+        "resolucao": "ataque",
+        "dano": "1d8",
+        "tipo": "fogo",
+        "concentracao": false,
+        "descricao": "Chama na mão ilumina 3 m (e 3 m de penumbra); pode ser arremessada até 9 m com ataque mágico à distância causando 1d8 de dano de fogo."
+      },
+      {
+        "nome": "Bordão Místico",
+        "circulo": "0",
+        "tempo": "1 ação bônus",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "1d8",
+        "tipo": "concussão",
+        "concentracao": false,
+        "descricao": "A madeira de uma clava ou bordão fica imbuída de magia, usando seu atributo de conjuração para ataque e dano (1d8 mágico)."
+      },
+      {
+        "nome": "Constrição",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "27 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "forca",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Plantas brotam em um quadrado de 6 m (terreno difícil); criaturas na área fazem salvaguarda de Força ou ficam impedidas."
+      },
+      {
+        "nome": "Passos Longos",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "O deslocamento da criatura tocada aumenta em 3 m pela duração."
+      },
+      {
+        "nome": "Falar com Animais",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S",
+        "duracao": "10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Permite compreender e comunicar-se verbalmente com bestas pela duração."
+      },
+      {
+        "nome": "Onda Trovejante",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal (cubo de 4,5 m)",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "constituicao",
+        "dano": "2d8",
+        "tipo": "trovejante",
+        "concentracao": false,
+        "descricao": "Cubo de 4,5 m; salvaguarda de Constituição ou sofre 2d8 de dano trovejante e é empurrado 3 m (metade do dano e sem empurrão se passar)."
+      },
+      {
+        "nome": "Mensageiro Animal",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S, M",
+        "duracao": "24 horas",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Uma besta Miúda entrega uma mensagem de até 25 palavras a um destinatário descrito por você em local já visitado."
+      },
+      {
+        "nome": "Pele de Árvore",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "A pele da criatura tocada fica áspera como casca de árvore e sua CA não pode ser menor que 16."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Conjuração",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Conjurador de 4º nível. Sabedoria (CD 12, +4 para acertar). Truques: druidismo, produzir chamas, bordão místico. 1º círculo (4): constrição, falar com animais, onda trovejante, passos longos. 2º círculo (3): mensageiro animal, pele de árvore."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Guardião da natureza vestido com peles, tecidos simples e um bordão nodoso entalhado com símbolos druídicos.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 11 (16 com pele de árvore). Sentidos: Percepção passiva 14. Idiomas: Druídico mais dois idiomas quaisquer. ND 2. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

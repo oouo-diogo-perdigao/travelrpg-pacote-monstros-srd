@@ -1,0 +1,234 @@
+{
+  "nome": "Diabo do Gelo",
+  "nomeOriginal": "Ice Devil",
+  "slug": "ice-devil",
+  "nd": "14",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Corruptor (diabo) (Grande)",
+    "antecedente": "ND 14 · 11.500 XP",
+    "alinhamento": "Leal e mau",
+    "xp": 11500,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 21,
+      "destreza": 14,
+      "constituicao": 18,
+      "inteligencia": 18,
+      "sabedoria": 15,
+      "carisma": 18
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 180,
+      "maxima": 180,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 19
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: contundente, perfurante e cortante de ataques não mágicos que não sejam de prata; Imunidade a dano: fogo, veneno; Imunidade a condições: envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d6",
+        "danoOutros": "3d6",
+        "tipo": "perfurante + 3d6 frio",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Garras",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d4",
+        "danoOutros": "3d6",
+        "tipo": "cortante + 3d6 frio",
+        "alcance": "1,5 m",
+        "propriedades": ""
+      },
+      {
+        "nome": "Cauda",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "2d6",
+        "danoOutros": "3d6",
+        "tipo": "contundente + 3d6 frio",
+        "alcance": "3 m",
+        "propriedades": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Visão Diabólica",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Escuridão mágica não impede a visão no escuro do diabo."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza três ataques: um com mordida, um com garras e um com cauda."
+      },
+      {
+        "nome": "Muralha de Gelo",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "10d6",
+        "descricao": "Recarga 6. Cria muralha opaca de gelo em superfície visível a até 18 m (até 9 m x 3 m x 30 cm, ou domo de 6 m). Criaturas no espaço fazem salvaguarda de Destreza CD 17 ou sofrem 10d6 de dano de frio (metade em sucesso). Seção destruída (CA 5, 30 PV) deixa ar gélido (CD 17 Con ou 5d6 frio)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Diabo alto e insetoide de carapaça azul-gelo translúcida, garras afiadas e cauda espinhosa.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos: percepção às cegas 18 m, visão no escuro 36 m, Percepção passiva 12. Idiomas: Infernal, telepatia 36 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

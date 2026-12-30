@@ -1,0 +1,327 @@
+{
+  "nome": "Gigante da Tempestade",
+  "nomeOriginal": "Storm Giant",
+  "slug": "storm-giant",
+  "nd": "13",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Gigante (Enorme)",
+    "antecedente": "ND 13 · 10.000 XP",
+    "alinhamento": "Caótico e bom",
+    "xp": 10000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 29,
+      "destreza": 14,
+      "constituicao": 20,
+      "inteligencia": 16,
+      "sabedoria": 18,
+      "carisma": 18
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": false,
+      "constituicao": true,
+      "inteligencia": false,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {
+      "arcanismo": "prof",
+      "atletismo": "prof",
+      "historia": "prof",
+      "percepcao": "prof"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 230,
+      "maxima": 230,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d12",
+        "atual": 20
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Resistência: frio; Imunidade a dano: elétrico, trovejante",
+    "ca": {
+      "armadura": "manual",
+      "manual": 16,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 15,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Espada Grande",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "6d6",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "3 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Rocha",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "4d12",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "18/72 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Detectar Magia",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Sente a presença de magia a até 9 m e pode usar uma ação para ver a aura e a escola de magia de objetos ou criaturas visíveis."
+      },
+      {
+        "nome": "Queda Suave",
+        "circulo": "1",
+        "tempo": "1 reação",
+        "alcance": "18 m",
+        "componentes": "V",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Até cinco criaturas em queda caem suavemente a 18 m por rodada sem sofrer dano de queda."
+      },
+      {
+        "nome": "Levitação",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "18 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 10 minutos",
+        "resolucao": "constituicao",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Faz uma criatura ou objeto subir ou descer até 6 m por turno (salvaguarda de Constituição se alvo involuntário)."
+      },
+      {
+        "nome": "Luz",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V",
+        "duracao": "1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Um objeto tocado emite luz plena em 6 m de raio e penumbra em mais 6 m."
+      },
+      {
+        "nome": "Controlar o Clima",
+        "circulo": "8",
+        "tempo": "10 minutos",
+        "alcance": "Pessoal (raio de 7,5 km)",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 8 horas",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Altera gradualmente precipitação, temperatura e vento em um raio de 7,5 km."
+      },
+      {
+        "nome": "Respirar na Água",
+        "circulo": "3",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "24 horas",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Até dez criaturas voluntárias a até 9 m podem respirar debaixo d'água por 24 horas."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Anfíbio",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode respirar ar e água."
+      },
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma (CD 17), sem componentes materiais. À vontade: detectar magia, levitação, luz, queda suave. 3/dia cada: controlar o clima, respirar na água."
+      },
+      {
+        "nome": "Conjuração Inata: Controlar o Clima (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura controlar o clima sem componentes materiais."
+      },
+      {
+        "nome": "Conjuração Inata: Respirar na Água (3/dia)",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura respirar na água sem componentes materiais."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques com espada grande."
+      },
+      {
+        "nome": "Golpe Relampejante (Recarga 5–6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "12d8",
+        "descricao": "Arremessa um relâmpago mágico em um ponto visível a até 150 m. Cada criatura a até 3 m do ponto faz salvaguarda de Destreza CD 17 ou sofre 54 (12d8) de dano elétrico (metade se passar)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Gigante majestoso de pele verde-marinha ou violeta pálida, vestindo brunea reluzente e empunhando uma espada ciclópica.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 16 (brunea). Deslocamento: natação 15 m. Sentidos: Percepção passiva 19. Idiomas: Comum, Gigante. ND 13. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

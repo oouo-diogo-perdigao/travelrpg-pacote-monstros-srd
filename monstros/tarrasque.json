@@ -1,0 +1,303 @@
+{
+  "nome": "Tarrasque",
+  "nomeOriginal": "Tarrasque",
+  "slug": "tarrasque",
+  "nd": "30",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 17,
+    "especie": "Monstruosidade (Colossal)",
+    "antecedente": "ND 30 · 155.000 XP",
+    "alinhamento": "Sem alinhamento",
+    "xp": 155000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 30,
+      "destreza": 11,
+      "constituicao": 30,
+      "inteligencia": 3,
+      "sabedoria": 11,
+      "carisma": 11
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": true,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 676,
+      "maxima": 676,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d20",
+        "atual": 33
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a fogo, veneno; concussão, perfurante, e cortante de não mágicos ataques. Imunidade a condições — enfeitiçado, amedrontado, paralisado, envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 25,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 12,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 19,
+        "dano": "4d12+10",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "3 m · 4d12+10 perfurante · escapar CD 20 · agarrado · impedido",
+        "ameaca": ""
+      },
+      {
+        "nome": "Garra",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 19,
+        "dano": "4d8+10",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "4,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Chifres",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 19,
+        "dano": "4d10+10",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "3 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Cauda",
+        "atributo": "nenhum",
+        "proficiencia": "nao",
+        "bonus": 19,
+        "dano": "4d6+10",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "6 m",
+        "propriedades": "Força CD 20 · 6 m · 4d6+10 concussão · caído",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Resistência lendária (3/dia)",
+        "origem": "Traço",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Pode transformar uma falha em salvaguarda em sucesso."
+      },
+      {
+        "nome": "Resistência à magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Vantagem em salvaguardas contra magias e efeitos mágicos."
+      },
+      {
+        "nome": "Carapaça refletora",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode desviar ou refletir raios, projéteis mágicos e magias de linha."
+      },
+      {
+        "nome": "Monstro de cerco",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Dano dobrado contra objetos e estruturas."
+      },
+      {
+        "nome": "Ataques múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "5 ataques. 1 × Mordida / 2 × Garra / 1 × Chifre / 1 × Cauda"
+      },
+      {
+        "nome": "Presença aterradora",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Aplica medo em alvos escolhidos. Repita o teste ao fim de cada turno. Sucesso concede imunidade por 24 h. Sabedoria CD 17 · 36 m · amedrontado · 1 min"
+      },
+      {
+        "nome": "Engolir",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "16d6",
+        "descricao": "Constituição CD 20 · 3 m · 9 m · 16d6 ácido · cego · caído · impedido"
+      },
+      {
+        "nome": "Ataque",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Executa um ataque da lista de ações."
+      },
+      {
+        "nome": "Mover",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Move-se sem provocar ataques de oportunidade."
+      },
+      {
+        "nome": "Abocanhar (2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Faz um ataque de mordida."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Tarrasque · Monstruosidade (Colossal)",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Sentidos — percepção às cegas 36 m, Percepção passiva 10. Idiomas — —. Salvaguardas ajustadas — Inteligência +5, Sabedoria +9, Carisma +9. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

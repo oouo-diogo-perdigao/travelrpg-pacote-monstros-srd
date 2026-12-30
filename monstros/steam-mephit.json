@@ -1,0 +1,218 @@
+{
+  "nome": "Mephit do Vapor",
+  "nomeOriginal": "Steam Mephit",
+  "slug": "steam-mephit",
+  "nd": "1/4",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Elemental (Pequeno)",
+    "antecedente": "ND 1/4 · 50 XP",
+    "alinhamento": "Neutro e mau",
+    "xp": 50,
+    "tamanho": "pequeno",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 5,
+      "destreza": 11,
+      "constituicao": 10,
+      "inteligencia": 11,
+      "sabedoria": 10,
+      "carisma": 12
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 21,
+      "maxima": 21,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d6",
+        "atual": 6
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a dano: fogo, veneno; Imunidade a condições: envenenado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 10,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Garras",
+        "atributo": "destreza",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d4",
+        "danoOutros": "1d4",
+        "tipo": "cortante + 1d4 fogo",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Nublar",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Sua imagem fica turva e ondulante; ataques contra você têm desvantagem (exceto contra sentidos que não dependam de visão)."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Explosão Mortal",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Ao morrer, explode em nuvem de vapor; cada criatura a até 1,5 m faz salvaguarda de Destreza CD 10 ou sofre 4 (1d8) de dano de fogo."
+      },
+      {
+        "nome": "Conjuração Inata: Nublar (1/dia)",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura nublar (Carisma) sem componentes materiais."
+      },
+      {
+        "nome": "Sopro de Vapor (Recarga 6)",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "1d8",
+        "descricao": "Exala cone de 4,5 m de vapor escaldante; salvaguarda de Destreza CD 10 ou sofre 4 (1d8) de dano de fogo (metade se passar)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Pequeno elemental alado de forma esguia, envolto em vapor fervente e gotículas cintilantes.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Deslocamento: voo 9 m. Sentidos: visão no escuro 18 m, Percepção passiva 10. Idiomas: Aquan, Ignan. ND 1/4. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

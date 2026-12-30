@@ -1,0 +1,241 @@
+{
+  "nome": "Golem de Ferro",
+  "nomeOriginal": "Iron Golem",
+  "slug": "iron-golem",
+  "nd": "16",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 13,
+    "especie": "Constructo (Grande)",
+    "antecedente": "ND 16 · 15.000 XP",
+    "alinhamento": "Sem alinhamento",
+    "xp": 15000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 24,
+      "destreza": 9,
+      "constituicao": 20,
+      "inteligencia": 3,
+      "sabedoria": 11,
+      "carisma": 1
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 210,
+      "maxima": 210,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d10",
+        "atual": 20
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a dano: fogo, psíquico, veneno; contundente, perfurante e cortante de ataques não mágicos que não sejam de adamante; Imunidade a condições: amedrontado, enfeitiçado, envenenado, exaustão, paralisado, petrificado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 20,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Pancada",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "3d8",
+        "danoOutros": "",
+        "tipo": "contundente",
+        "alcance": "1,5 m",
+        "propriedades": "Ataque mágico"
+      },
+      {
+        "nome": "Espada",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "3d10",
+        "danoOutros": "",
+        "tipo": "cortante",
+        "alcance": "3 m",
+        "propriedades": "Ataque mágico"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Absorção de Fogo",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Sempre que sofre dano de fogo, não recebe dano e recupera PV iguais ao dano causado."
+      },
+      {
+        "nome": "Forma Imutável",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "É imune a qualquer magia ou efeito que altere sua forma."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Armas Mágicas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Os ataques com armas do golem são mágicos."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza dois ataques corpo a corpo."
+      },
+      {
+        "nome": "Sopro Venenoso",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "10d8",
+        "descricao": "Recarga 5–6. Exala gás venenoso em cone de 4,5 m; salvaguarda de Constituição CD 19 ou sofre 10d8 de dano de veneno (metade em sucesso)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Colosso humanoide forjado em placas pesadas de ferro maciço, empunhando grande lâmina metálica.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Nota: acerto +13 conforme bloco (+1 via bônus). Sentidos: visão no escuro 36 m, Percepção passiva 10. Idiomas: entende os idiomas do criador mas não fala. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

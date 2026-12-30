@@ -1,0 +1,268 @@
+{
+  "nome": "Kraken",
+  "nomeOriginal": "Kraken",
+  "slug": "kraken",
+  "nd": "23",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 20,
+    "especie": "Monstruosidade (titã) (Colossal)",
+    "antecedente": "ND 23 · 50.000 XP",
+    "alinhamento": "Caótico e mau",
+    "xp": 50000,
+    "tamanho": "grande",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 30,
+      "destreza": 11,
+      "constituicao": 25,
+      "inteligencia": 22,
+      "sabedoria": 18,
+      "carisma": 20
+    },
+    "salvaguarda": {
+      "forca": true,
+      "destreza": true,
+      "constituicao": true,
+      "inteligencia": true,
+      "sabedoria": true,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {},
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 472,
+      "maxima": 472,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d20",
+        "atual": 27
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "Imunidade a dano: elétrico; contundente, perfurante e cortante de ataques não mágicos; Imunidade a condições: amedrontado, paralisado",
+    "ca": {
+      "armadura": "manual",
+      "manual": 18,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 6,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Mordida",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "3d8",
+        "danoOutros": "",
+        "tipo": "perfurante",
+        "alcance": "1,5 m",
+        "propriedades": "Engole criatura Grande ou menor agarrada (12d6 ácido/turno; CD 25 Con após 50+ de dano interno para regurgitar)"
+      },
+      {
+        "nome": "Tentáculo",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 1,
+        "dano": "3d6",
+        "danoOutros": "",
+        "tipo": "contundente",
+        "alcance": "9 m",
+        "propriedades": "Agarra e impede alvo (escapar CD 18; até 10 alvos)"
+      }
+    ],
+    "conjuracao": {
+      "atributo": "inteligencia",
+      "tipo": "nenhum",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [],
+    "caracteristicas": [
+      {
+        "nome": "Anfíbio",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode respirar ar e água."
+      },
+      {
+        "nome": "Movimento Livre",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Ignora terreno difícil; efeitos mágicos não reduzem deslocamento nem impedem. Gasta 1,5 m para escapar de agarrão/contenção não mágica."
+      },
+      {
+        "nome": "Monstro de Cerco",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Causa dano dobrado a objetos e estruturas."
+      },
+      {
+        "nome": "Ataques Múltiplos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Realiza três ataques de tentáculo, podendo substituir cada um por um uso de Arremessar."
+      },
+      {
+        "nome": "Arremessar",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "1d6",
+        "descricao": "Arremessa objeto ou criatura Grande ou menor agarrada a até 18 m, derrubando caído (1d6 contundente por cada 3 m se atingir superfície ou outra criatura, CD 18 Des)."
+      },
+      {
+        "nome": "Tempestade de Relâmpagos",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "4d10",
+        "descricao": "Cria três relâmpagos em alvos visíveis a até 36 m; salvaguarda de Destreza CD 23 ou sofre 4d10 de dano elétrico (metade em sucesso)."
+      },
+      {
+        "nome": "Ataque de Tentáculo ou Arremessar (Lendária)",
+        "origem": "Ação lendária",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Possui 3 ações lendárias por rodada. Realiza um ataque de tentáculo ou usa Arremessar."
+      },
+      {
+        "nome": "Tempestade de Relâmpagos (Lendária, 2 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "4d10",
+        "descricao": "Custa 2 ações. Usa Tempestade de Relâmpagos."
+      },
+      {
+        "nome": "Nuvem de Tinta (Lendária, 3 ações)",
+        "origem": "Ação lendária",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "3d10",
+        "descricao": "Custa 3 ações. Debaixo d'água, expele tinta em raio de 18 m (escuridão densa); criaturas que terminam o turno lá fazem salvaguarda de Constituição CD 23 ou sofrem 3d10 de dano de veneno (metade em sucesso)."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Cefalópode titânico de dezenas de metros com dez tentáculos musculosos e bico colossal.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "Deslocamento: natação 18 m. Salvaguardas reais (BP +7): For +17, Des +7, Con +14, Int +13, Sab +11. Ataques com +17 conforme errata oficial do SRD 5.1. Sentidos: visão verdadeira 36 m, Percepção passiva 14. Idiomas: entende Abissal, Celestial, Infernal e Primordial mas não fala, telepatia 36 m. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}

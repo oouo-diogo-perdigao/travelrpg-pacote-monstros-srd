@@ -1,0 +1,361 @@
+{
+  "nome": "Dríade",
+  "nomeOriginal": "Dryad",
+  "slug": "dryad",
+  "nd": "1",
+  "modelo": "dnd-5e",
+  "versao": 1,
+  "dados": {
+    "regras": "2014",
+    "classe": "",
+    "subclasse": "",
+    "nivel": 1,
+    "especie": "Fada (Médio)",
+    "antecedente": "ND 1 · 200 XP",
+    "alinhamento": "Neutro",
+    "xp": 200,
+    "tamanho": "medio",
+    "momento": {
+      "modo": "normal",
+      "mod": "",
+      "dano": ""
+    },
+    "atributos": {
+      "forca": 10,
+      "destreza": 12,
+      "constituicao": 11,
+      "inteligencia": 14,
+      "sabedoria": 15,
+      "carisma": 18
+    },
+    "salvaguarda": {
+      "forca": false,
+      "destreza": false,
+      "constituicao": false,
+      "inteligencia": false,
+      "sabedoria": false,
+      "carisma": false,
+      "outros": 0
+    },
+    "treino": {
+      "percepcao": "prof",
+      "furtividade": "esp"
+    },
+    "periciaOutros": {},
+    "passivaOutros": 0,
+    "inspiracao": false,
+    "vida": {
+      "atual": 22,
+      "maxima": 22,
+      "temporaria": 0
+    },
+    "dv": {
+      "a": {
+        "dado": "d8",
+        "atual": 5
+      },
+      "b": {
+        "dado": "d8",
+        "atual": 0,
+        "total": 0
+      }
+    },
+    "morte": {
+      "s1": false,
+      "s2": false,
+      "s3": false,
+      "f1": false,
+      "f2": false,
+      "f3": false
+    },
+    "exaustao": 0,
+    "condicoes": "",
+    "resistencias": "",
+    "ca": {
+      "armadura": "manual",
+      "manual": 11,
+      "escudo": false,
+      "outros": 0
+    },
+    "iniciativaOutros": 0,
+    "deslocamento": 9,
+    "municao": {
+      "a": {
+        "nome": "",
+        "atual": 0
+      },
+      "b": {
+        "nome": "",
+        "atual": 0
+      }
+    },
+    "ataques": [
+      {
+        "nome": "Clava",
+        "atributo": "forca",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d4",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "",
+        "ameaca": ""
+      },
+      {
+        "nome": "Clava (Bordão Místico)",
+        "atributo": "carisma",
+        "proficiencia": "",
+        "bonus": 0,
+        "dano": "1d8",
+        "danoOutros": "",
+        "tipo": "concussão",
+        "alcance": "1,5 m",
+        "propriedades": "Mágica; usa Carisma",
+        "ameaca": ""
+      }
+    ],
+    "conjuracao": {
+      "atributo": "carisma",
+      "tipo": "completo",
+      "nivel": null,
+      "cdOutros": 0,
+      "ataqueOutros": 0
+    },
+    "concentracao": "",
+    "pacto": {
+      "nivel": null,
+      "atual": 0
+    },
+    "espacos": {
+      "c1": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c2": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c3": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c4": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c5": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c6": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c7": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c8": {
+        "atual": 0,
+        "ajuste": 0
+      },
+      "c9": {
+        "atual": 0,
+        "ajuste": 0
+      }
+    },
+    "magias": [
+      {
+        "nome": "Druidismo",
+        "circulo": "0",
+        "tempo": "1 ação",
+        "alcance": "9 m",
+        "componentes": "V, S",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria pequenos efeitos naturais inofensivos, prevê o clima por 24 horas, faz flores desabrocharem ou acende/apaga pequenas chamas."
+      },
+      {
+        "nome": "Constrição",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "27 m",
+        "componentes": "V, S",
+        "duracao": "Concentração, até 1 minuto",
+        "resolucao": "forca",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Plantas brotam em um quadrado de 6 m (terreno difícil); criaturas na área fazem salvaguarda de Força ou ficam impedidas."
+      },
+      {
+        "nome": "Bom Fruto",
+        "circulo": "1",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Instantânea",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": false,
+        "descricao": "Cria até 10 frutos mágicos; comer um fruto com uma ação restaura 1 PV e sustenta uma criatura por um dia."
+      },
+      {
+        "nome": "Pele de Árvore",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "A pele da criatura tocada fica áspera como casca de árvore e sua CA não pode ser menor que 16."
+      },
+      {
+        "nome": "Passos sem Pegadas",
+        "circulo": "2",
+        "tempo": "1 ação",
+        "alcance": "Pessoal",
+        "componentes": "V, S, M",
+        "duracao": "Concentração, até 1 hora",
+        "resolucao": "",
+        "dano": "",
+        "tipo": "",
+        "concentracao": true,
+        "descricao": "Você e aliados a até 9 m recebem +10 em testes de Destreza (Furtividade) e não deixam rastros não mágicos."
+      },
+      {
+        "nome": "Bordão Místico",
+        "circulo": "0",
+        "tempo": "1 ação bônus",
+        "alcance": "Toque",
+        "componentes": "V, S, M",
+        "duracao": "1 minuto",
+        "resolucao": "",
+        "dano": "1d8",
+        "tipo": "concussão",
+        "concentracao": false,
+        "descricao": "A madeira de uma clava ou bordão fica imbuída de magia, usando seu atributo de conjuração para ataque e dano (1d8 mágico)."
+      }
+    ],
+    "caracteristicas": [
+      {
+        "nome": "Conjuração Inata",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Carisma (CD 14), sem componentes materiais. À vontade: druidismo. 3/dia cada: bom fruto, constrição. 1/dia cada: bordão místico, passos sem pegadas, pele de árvore."
+      },
+      {
+        "nome": "Inatas 3/dia: Bom Fruto",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura bom fruto sem componentes materiais."
+      },
+      {
+        "nome": "Inatas 3/dia: Constrição",
+        "origem": "Ação",
+        "atual": 3,
+        "maximo": 3,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura constrição (CD 14) sem componentes materiais."
+      },
+      {
+        "nome": "Inatas 1/dia: Pele de Árvore",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura pele de árvore sem componentes materiais."
+      },
+      {
+        "nome": "Inatas 1/dia: Passos sem Pegadas",
+        "origem": "Ação",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura passos sem pegadas sem componentes materiais."
+      },
+      {
+        "nome": "Inatas 1/dia: Bordão Místico",
+        "origem": "Ação bônus",
+        "atual": 1,
+        "maximo": 1,
+        "recarga": "longo",
+        "rolagem": "",
+        "descricao": "Conjura bordão místico sem componentes materiais."
+      },
+      {
+        "nome": "Resistência à Magia",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Tem vantagem em salvaguardas contra magias e outros efeitos mágicos."
+      },
+      {
+        "nome": "Falar com Bestas e Plantas",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Pode se comunicar com bestas e plantas como se compartilhassem um idioma."
+      },
+      {
+        "nome": "Passo Arbóreo",
+        "origem": "Traço",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Uma vez por turno, usa 3 m de deslocamento para entrar magicamente em uma árvore viva ao alcance e sair por outra árvore viva a até 18 m, surgindo a até 1,5 m dela (ambas Grande ou maiores)."
+      },
+      {
+        "nome": "Encanto Feérico",
+        "origem": "Ação",
+        "atual": null,
+        "maximo": null,
+        "recarga": "",
+        "rolagem": "",
+        "descricao": "Um humanoide ou besta visível a até 9 m que possa vê-la faz salvaguarda de Sabedoria CD 14 ou fica enfeitiçado por 24 horas (vê a dríade como amiga confiável). Repete o teste ao sofrer dano; se passar, fica imune por 24 horas. Máximo de 1 humanoide e 3 bestas enfeitiçadas por vez."
+      }
+    ],
+    "moedas": {
+      "pc": 0,
+      "pp": 0,
+      "pe": 0,
+      "po": 0,
+      "pl": 0,
+      "contar": false
+    },
+    "cargaOutros": 0,
+    "itens": [],
+    "historia": {
+      "aparencia": "Espírito feérico da floresta de aparência élfica, com pele de tom amadeirado e cabelos feitos de folhas vivas.",
+      "tracos": "",
+      "ideais": "",
+      "vinculos": "",
+      "defeitos": "",
+      "proficiencias": "",
+      "passado": "",
+      "anotacoes": "CA: 11 (16 com pele de árvore). Sentidos: visão no escuro 18 m, Percepção passiva 14. Idiomas: Élfico, Silvestre. ND 1. Fonte: SRD 5.1, Wizards of the Coast LLC, CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode). Tradução e adaptação métrica pelo Travel RPG."
+    }
+  }
+}
