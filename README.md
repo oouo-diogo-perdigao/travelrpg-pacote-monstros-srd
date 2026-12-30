@@ -1,9 +1,11 @@
 # Monstros SRD 5.1 (compatível com a 5ª edição)
 
-324 fichas de criaturas do SRD 5.1 para o Travel RPG, em português do Brasil e com medidas em metros. Versão 1.0.0.
+324 fichas de criaturas do SRD 5.1 para o Travel RPG, em português do Brasil e com medidas em metros. Versão 1.1.0.
 
 - `pacote.json`: manifesto do pacote
-- `monstros/<slug>.json`: uma ficha por arquivo (modelo `dnd-5e`, versão 1)
+- `monstros/<pasta do ND>/<slug>.json`: uma ficha por arquivo (modelo `dnd-5e`, versão 1)
+
+As pastas seguem o nível de desafio (ND) em ordem crescente, com prefixo de dois dígitos; frações usam hífen (`ND 1-8` é ND 1/8). As fichas sem ND ficam na última pasta.
 
 ## Licença e atribuição
 
